@@ -1,0 +1,86 @@
+{
+  "models": {
+    "markettime_gat": {
+      "auroc": 0.7478258891813602,
+      "brier": 0.2002166509628296,
+      "macro_f1": 0.4391487691545178,
+      "best_epoch": 10,
+      "val_loss": 1.3758130085171867,
+      "test_loss": 1.49202836682878,
+      "test_samples": 34955,
+      "latency_ms": 0.006626806837416537,
+      "samples_per_sec": 150902.24063175655,
+      "elapsed_seconds": 272.5505212989956,
+      "gpu": {
+        "device": "cuda:0",
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "precision": "bf16",
+        "name": "NVIDIA H200",
+        "cuda": "13.0",
+        "peak_vram_bytes": 242170368,
+        "total_vram_bytes": 150109880320
+      },
+      "weights": "event_graph_best.pt",
+      "sha256": "29b2a393ac2f7b6098e97acae95a2c757463fef099d725f1b7929ef6f15bae9f",
+      "parameters": 21444
+    },
+    "graph_free_mlp": {
+      "auroc": 0.7362882944185392,
+      "brier": 0.20258499681949615,
+      "macro_f1": 0.42953195173426856,
+      "best_epoch": 14,
+      "val_loss": 1.386276416229888,
+      "test_loss": 1.4958618670433415,
+      "test_samples": 34955,
+      "latency_ms": 0.0016928254329450104,
+      "samples_per_sec": 590728.3648617559,
+      "elapsed_seconds": 69.8659335130069,
+      "gpu": {
+        "device": "cuda:0",
+        "torch": "2.10.0a0+b558c986e8.nv25.11",
+        "precision": "bf16",
+        "name": "NVIDIA H200",
+        "cuda": "13.0",
+        "peak_vram_bytes": 242170368,
+        "total_vram_bytes": 150109880320
+      },
+      "weights": "graph_free_mlp_best.pt",
+      "sha256": "5fc10aab27d9abd64cf590cf12a0b664668ba7fbe1bb01c31eaaaf718e9810a2",
+      "parameters": 2244
+    }
+  },
+  "epochs": 20,
+  "seed": 263,
+  "synthetic_smoke": false,
+  "node_count": 1524385,
+  "event_count": 304877,
+  "edge_count": 1217914,
+  "edge_types": [
+    "TICKER_IN_SECTOR",
+    "SECTOR_IN_INDEX",
+    "EVENT_ON_TICKER",
+    "CO_REACTION_EDGE"
+  ],
+  "split_counts": {
+    "train": 253514,
+    "val": 16408,
+    "test": 34955
+  },
+  "gpu": {
+    "device": "cuda:0",
+    "torch": "2.10.0a0+b558c986e8.nv25.11",
+    "precision": "bf16",
+    "name": "NVIDIA H200",
+    "cuda": "13.0",
+    "peak_vram_bytes": 242170368,
+    "total_vram_bytes": 150109880320
+  },
+  "elapsed_seconds": 343.5257765080023,
+  "tensor_sha256": "6bcf84b98b8a8825747914498d3248ccbb193991c72a8f2d616ad28c6f33514d",
+  "history_sha256": "45ef54066d08d2bb35c941232c9f6f698f3e1f285f181dd8c6a665d6985507fa",
+  "metrics": {
+    "auroc": "vol_expansion",
+    "brier": "vol_expansion",
+    "macro_f1": "reaction_class"
+  }
+}

@@ -1,0 +1,3144 @@
+{
+  "schema_version": 1,
+  "synthetic": false,
+  "assets": {
+    "NVDA": {
+      "name": "NVIDIA",
+      "sector": "반도체",
+      "etf": "SMH",
+      "peers": [
+        "AMD",
+        "AVGO"
+      ],
+      "events": [
+        {
+          "id": "EVT-NVDA-20251119",
+          "date": "2025-11-19",
+          "title": "분기 실적 발표",
+          "form": "10-Q",
+          "change": 4.82,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "NVDA의 분기 실적 발표에서 데이터센터 매출 증가와 차세대 칩 공급 확대 흐름이 확인됐습니다. 공시 당일 주가는 4.82% 상승했습니다. [EVT-NVDA-20251119]",
+          "context": "반도체 ETF인 SMH와 동종 종목 AMD, AVGO의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-NVDA-20250827",
+          "date": "2025-08-27",
+          "title": "주요 경영사항",
+          "form": "8-K",
+          "change": -2.16,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "NVDA의 주요 경영사항에서 수출 규제에 따른 재고 비용 증가 흐름이 확인됐습니다. 공시 당일 주가는 2.16% 하락했습니다. [EVT-NVDA-20250827]",
+          "context": "반도체 ETF인 SMH와 동종 종목 AMD, AVGO의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-NVDA-20250528",
+          "date": "2025-05-28",
+          "title": "분기 보고서",
+          "form": "10-Q",
+          "change": 1.24,
+          "regime": "CALM",
+          "impact": "LOW_IMPACT",
+          "analysis": "NVDA의 분기 보고서에서 신규 서버용 칩 출하 흐름이 확인됐습니다. 공시 당일 주가는 1.24% 상승했습니다. [EVT-NVDA-20250528]",
+          "context": "반도체 ETF인 SMH와 동종 종목 AMD, AVGO의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-NVDA-20250226",
+          "date": "2025-02-26",
+          "title": "연간 보고서",
+          "form": "10-K",
+          "change": -5.37,
+          "regime": "STRESS",
+          "impact": "SHOCK",
+          "analysis": "NVDA의 연간 보고서에서 주요 고객의 주문 일정 변경 흐름이 확인됐습니다. 공시 당일 주가는 5.37% 하락했습니다. [EVT-NVDA-20250226]",
+          "context": "반도체 ETF인 SMH와 동종 종목 AMD, AVGO의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        }
+      ]
+    },
+    "AAPL": {
+      "name": "Apple",
+      "sector": "기술 하드웨어",
+      "etf": "XLK",
+      "peers": [
+        "DELL",
+        "HPQ"
+      ],
+      "events": [
+        {
+          "id": "EVT-AAPL-20251119",
+          "date": "2025-11-19",
+          "title": "분기 실적 발표",
+          "form": "10-Q",
+          "change": -1.32,
+          "regime": "CALM",
+          "impact": "LOW_IMPACT",
+          "analysis": "AAPL의 분기 실적 발표에서 중화권 매출 감소 흐름이 확인됐습니다. 공시 당일 주가는 1.32% 하락했습니다. [EVT-AAPL-20251119]",
+          "context": "기술 하드웨어 ETF인 XLK와 동종 종목 DELL, HPQ의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-AAPL-20250827",
+          "date": "2025-08-27",
+          "title": "주요 경영사항",
+          "form": "8-K",
+          "change": 3.25,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "AAPL의 주요 경영사항에서 서비스 매출 증가 흐름이 확인됐습니다. 공시 당일 주가는 3.25% 상승했습니다. [EVT-AAPL-20250827]",
+          "context": "기술 하드웨어 ETF인 XLK와 동종 종목 DELL, HPQ의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-AAPL-20250528",
+          "date": "2025-05-28",
+          "title": "분기 보고서",
+          "form": "10-Q",
+          "change": -0.58,
+          "regime": "CALM",
+          "impact": "LOW_IMPACT",
+          "analysis": "AAPL의 분기 보고서에서 스마트폰 출하 감소 흐름이 확인됐습니다. 공시 당일 주가는 0.58% 하락했습니다. [EVT-AAPL-20250528]",
+          "context": "기술 하드웨어 ETF인 XLK와 동종 종목 DELL, HPQ의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-AAPL-20250226",
+          "date": "2025-02-26",
+          "title": "연간 보고서",
+          "form": "10-K",
+          "change": 2.07,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "AAPL의 연간 보고서에서 자사주 매입 한도 확대 흐름이 확인됐습니다. 공시 당일 주가는 2.07% 상승했습니다. [EVT-AAPL-20250226]",
+          "context": "기술 하드웨어 ETF인 XLK와 동종 종목 DELL, HPQ의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        }
+      ]
+    },
+    "MSFT": {
+      "name": "Microsoft",
+      "sector": "소프트웨어",
+      "etf": "IGV",
+      "peers": [
+        "ORCL",
+        "CRM"
+      ],
+      "events": [
+        {
+          "id": "EVT-MSFT-20251119",
+          "date": "2025-11-19",
+          "title": "분기 실적 발표",
+          "form": "10-Q",
+          "change": 2.45,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "MSFT의 분기 실적 발표에서 클라우드 계약 증가 흐름이 확인됐습니다. 공시 당일 주가는 2.45% 상승했습니다. [EVT-MSFT-20251119]",
+          "context": "소프트웨어 ETF인 IGV와 동종 종목 ORCL, CRM의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-MSFT-20250827",
+          "date": "2025-08-27",
+          "title": "주요 경영사항",
+          "form": "8-K",
+          "change": 0.84,
+          "regime": "CALM",
+          "impact": "LOW_IMPACT",
+          "analysis": "MSFT의 주요 경영사항에서 기업용 구독 매출 증가 흐름이 확인됐습니다. 공시 당일 주가는 0.84% 상승했습니다. [EVT-MSFT-20250827]",
+          "context": "소프트웨어 ETF인 IGV와 동종 종목 ORCL, CRM의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-MSFT-20250528",
+          "date": "2025-05-28",
+          "title": "분기 보고서",
+          "form": "10-Q",
+          "change": -3.28,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "MSFT의 분기 보고서에서 서버 투자 비용 증가 흐름이 확인됐습니다. 공시 당일 주가는 3.28% 하락했습니다. [EVT-MSFT-20250528]",
+          "context": "소프트웨어 ETF인 IGV와 동종 종목 ORCL, CRM의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-MSFT-20250226",
+          "date": "2025-02-26",
+          "title": "연간 보고서",
+          "form": "10-K",
+          "change": 5.44,
+          "regime": "STRESS",
+          "impact": "SHOCK",
+          "analysis": "MSFT의 연간 보고서에서 기업 고객의 클라우드 전환 가속 흐름이 확인됐습니다. 공시 당일 주가는 5.44% 상승했습니다. [EVT-MSFT-20250226]",
+          "context": "소프트웨어 ETF인 IGV와 동종 종목 ORCL, CRM의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        }
+      ]
+    },
+    "TSLA": {
+      "name": "Tesla",
+      "sector": "자동차",
+      "etf": "CARZ",
+      "peers": [
+        "GM",
+        "F"
+      ],
+      "events": [
+        {
+          "id": "EVT-TSLA-20251119",
+          "date": "2025-11-19",
+          "title": "분기 실적 발표",
+          "form": "10-Q",
+          "change": -6.42,
+          "regime": "STRESS",
+          "impact": "SHOCK",
+          "analysis": "TSLA의 분기 실적 발표에서 차량 인도량 감소와 판매 가격 인하 흐름이 확인됐습니다. 공시 당일 주가는 6.42% 하락했습니다. [EVT-TSLA-20251119]",
+          "context": "자동차 ETF인 CARZ와 동종 종목 GM, F의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-TSLA-20250827",
+          "date": "2025-08-27",
+          "title": "주요 경영사항",
+          "form": "8-K",
+          "change": 2.18,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "TSLA의 주요 경영사항에서 에너지 저장장치 매출 증가 흐름이 확인됐습니다. 공시 당일 주가는 2.18% 상승했습니다. [EVT-TSLA-20250827]",
+          "context": "자동차 ETF인 CARZ와 동종 종목 GM, F의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-TSLA-20250528",
+          "date": "2025-05-28",
+          "title": "분기 보고서",
+          "form": "10-Q",
+          "change": 1.13,
+          "regime": "CALM",
+          "impact": "LOW_IMPACT",
+          "analysis": "TSLA의 분기 보고서에서 원자재 가격 하락 흐름이 확인됐습니다. 공시 당일 주가는 1.13% 상승했습니다. [EVT-TSLA-20250528]",
+          "context": "자동차 ETF인 CARZ와 동종 종목 GM, F의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        },
+        {
+          "id": "EVT-TSLA-20250226",
+          "date": "2025-02-26",
+          "title": "연간 보고서",
+          "form": "10-K",
+          "change": 4.29,
+          "regime": "TRANSITION",
+          "impact": "VOL_EXPANSION",
+          "analysis": "TSLA의 연간 보고서에서 신규 공장 가동률 상승 흐름이 확인됐습니다. 공시 당일 주가는 4.29% 상승했습니다. [EVT-TSLA-20250226]",
+          "context": "자동차 ETF인 CARZ와 동종 종목 GM, F의 같은 기간 변동을 비교하면 업종 전반의 움직임과 개별 기업의 반응을 구분할 수 있습니다."
+        }
+      ]
+    }
+  },
+  "benchmarks": [
+    {
+      "model": "EWMA / Logistic (Baseline)",
+      "auroc": 0.8614,
+      "brier": 0.1537,
+      "macro_f1": 0.3634,
+      "spearman": 0.683,
+      "samples_per_sec": 2048460.0,
+      "gpu": "H200 CPU/BF16"
+    },
+    {
+      "model": "PatchTST (H200 BF16, 20ep)",
+      "auroc": 0.8953,
+      "brier": 0.1335,
+      "macro_f1": 0.4927,
+      "spearman": 0.7929,
+      "samples_per_sec": 330530.8,
+      "gpu": "NVIDIA H200"
+    },
+    {
+      "model": "TFT (Temporal Fusion Transformer)",
+      "auroc": 0.8947,
+      "brier": 0.131,
+      "macro_f1": 0.4684,
+      "spearman": 0.7938,
+      "samples_per_sec": 837880.4,
+      "gpu": "NVIDIA H200"
+    },
+    {
+      "model": "MarketTime-Multiscale (H200)",
+      "auroc": 0.8952,
+      "brier": 0.1311,
+      "macro_f1": 0.4595,
+      "spearman": 0.7938,
+      "samples_per_sec": 761321.3,
+      "gpu": "NVIDIA H200"
+    },
+    {
+      "model": "MarketTimeGAT (Event Graph GNN)",
+      "auroc": 0.7478,
+      "brier": 0.2002,
+      "macro_f1": 0.4391,
+      "spearman": 0.0,
+      "samples_per_sec": 150902.2,
+      "gpu": "NVIDIA H200"
+    },
+    {
+      "model": "Graph-Free MLP (GNN Baseline)",
+      "auroc": 0.7363,
+      "brier": 0.2026,
+      "macro_f1": 0.4295,
+      "spearman": 0.0,
+      "samples_per_sec": 590728.4,
+      "gpu": "NVIDIA H200"
+    }
+  ],
+  "fusion": {
+    "n": 60,
+    "base": {
+      "json_valid": 0.0,
+      "regime_match": 0.0,
+      "impact_match": 0.0,
+      "graph_neighbor_f1": 0.0,
+      "evidence_citation_f1": 0.0,
+      "temporal_cutoff_compliant": 0.0,
+      "guardrail_compliant": 0.0,
+      "latency_sec": 2.177442601383763,
+      "tokens_per_sec": 198.7760928669497
+    },
+    "adapter": {
+      "json_valid": 1.0,
+      "regime_match": 0.7833333333333333,
+      "impact_match": 0.43333333333333335,
+      "graph_neighbor_f1": 1.0,
+      "evidence_citation_f1": 1.0,
+      "temporal_cutoff_compliant": 1.0,
+      "guardrail_compliant": 1.0,
+      "latency_sec": 2.041270451050029,
+      "tokens_per_sec": 115.74985178832091
+    },
+    "delta": {
+      "json_valid": 1.0,
+      "regime_match": 0.7833333333333333,
+      "impact_match": 0.43333333333333335,
+      "graph_neighbor_f1": 1.0,
+      "evidence_citation_f1": 1.0,
+      "temporal_cutoff_compliant": 1.0,
+      "guardrail_compliant": 1.0,
+      "latency_sec": -0.13617215033373203,
+      "tokens_per_sec": -83.02624107862896
+    },
+    "ci95": {
+      "json_valid": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          1.0,
+          1.0
+        ],
+        "delta": [
+          1.0,
+          1.0
+        ]
+      },
+      "regime_match": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          0.6666666666666666,
+          0.8833333333333333
+        ],
+        "delta": [
+          0.6666666666666666,
+          0.8833333333333333
+        ]
+      },
+      "impact_match": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          0.3,
+          0.55
+        ],
+        "delta": [
+          0.3,
+          0.55
+        ]
+      },
+      "graph_neighbor_f1": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          1.0,
+          1.0
+        ],
+        "delta": [
+          1.0,
+          1.0
+        ]
+      },
+      "evidence_citation_f1": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          1.0,
+          1.0
+        ],
+        "delta": [
+          1.0,
+          1.0
+        ]
+      },
+      "temporal_cutoff_compliant": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          1.0,
+          1.0
+        ],
+        "delta": [
+          1.0,
+          1.0
+        ]
+      },
+      "guardrail_compliant": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "adapter": [
+          1.0,
+          1.0
+        ],
+        "delta": [
+          1.0,
+          1.0
+        ]
+      },
+      "latency_sec": {
+        "base": [
+          1.94203774266908,
+          2.4516365814305043
+        ],
+        "adapter": [
+          2.036860356239915,
+          2.0455964065188685
+        ],
+        "delta": [
+          -0.4087342900047331,
+          0.09848255697987847
+        ]
+      },
+      "tokens_per_sec": {
+        "base": [
+          185.5740783686031,
+          211.78898518292752
+        ],
+        "adapter": [
+          114.60582030483246,
+          116.88343236691749
+        ],
+        "delta": [
+          -95.55706528561474,
+          -69.41235642058932
+        ]
+      }
+    },
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 42,
+      "unit": "paired sample"
+    },
+    "samples": [
+      {
+        "id": "1291722",
+        "cutoff_date": "2025-05-15",
+        "ticker": "010820",
+        "reference": {
+          "cutoff_date": "2025-05-15",
+          "ticker": "010820",
+          "sector": "Unclassified",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "VOL_EXPANSION",
+          "graph_neighbors_cited": [
+            "338100",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            1291722,
+            1290579
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "010820의 최근 5거래일 수익률은 -6.33%, 20일 일간 변동성은 2.00%입니다. 338100의 이전 공시 후 5일 수익률은 2.94%였고 비교 지수의 최근 5일 변동률은 1.33%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"조정 국면\",\n    \"forecast\": {\n      \"short_term\": {\n        \"direction\": \"하락 가능성\",\n        \"confidence\": \"중간\",\n        \"basis\": [\n          \"1일 수익률 -1.33%, 5일 수익률 -6.33%로 단기 하락 추세\",\n          \"5일 변동성(0.0207)이 20일 변동성(0.0199)보다 높아 불안정성 증가\"\n        ]\n      },\n      \"medium_term\": {\n        \"direction\": \"회복 전망\",\n        \"confidence\": \"높음\",\n        \"basis\": [\n          \"20일 수익률 +4.67%로 장기적 상승세 유지\",\n          \"시장 동기화 지표(0.0614)가 양수로 시장 흐름과 동조\"\n        ]\n      }\n    },\n    \"event_impact_prediction\": {\n      \"upcoming_disclosure\": {\n        \"event_id\": 1291722,\n        \"expected_impact\": \"부정적\",\n        \"reason\": \"최근 5일 동종업종 상대수익률 -7.66%로 업종 전체 약세\"\n      },\n      \"historical_event\": {\n        \"event_id\": 1290579,\n        \"observed_impact\": \"제한적\",\n        \"reaction_period\": \"5일\",\n        \"recovery_sign\": \"2-hop 섹터 ETF 5일 +1.33% 반등\"\n      }\n    },\n    \"key",
+        "adapter": "{\"cutoff_date\": \"2025-05-15\", \"ticker\": \"010820\", \"sector\": \"Unclassified\", \"market_regime\": \"TRANSITION\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"338100\", \"unclassified_basket\"], \"evidence_events_cited\": [1291722, 1290579], \"temporal_cutoff_verified\": true, \"summary_ko\": \"010820의 최근 5거래일 수익률은 -6.33%, 20일 일간 변동성은 2.00%입니다. 338100의 이전 공시 후 5일 수익률은 2.94%였고 비교 지수의 최근 5일 변동률은 1.33%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "713653",
+        "cutoff_date": "2025-11-05",
+        "ticker": "AMPL",
+        "reference": {
+          "cutoff_date": "2025-11-05",
+          "ticker": "AMPL",
+          "sector": "Unclassified",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "WETH",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            713653,
+            722066
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "AMPL의 최근 5거래일 수익률은 -1.03%, 20일 일간 변동성은 2.31%입니다. WETH의 이전 공시 후 5일 수익률은 18.79%였고 비교 지수의 최근 5일 변동률은 -3.83%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"조정 국면\",\n    \"key_indicators\": {\n      \"short_term\": {\n        \"1d_return\": 1.69%,\n        \"5d_return\": -1.03%,\n        \"volatility\": \"5d_vol 2.61%, 20d_vol 2.31%\"\n      },\n      \"medium_term\": {\n        \"20d_return\": -6.41%,\n        \"drawdown\": -6.95%,\n        \"market_correlation\": \"20d_sync 83.03%\"\n      }\n    },\n    \"sector_analysis\": {\n      \"relative_performance\": {\n        \"5d_vs_sector\": \"+2.80%\",\n        \"20d_vs_sector\": \"-0.09%\"\n      },\n      \"sector_etf_movement\": \"unclassified_basket -3.83% (5d)\"\n    },\n    \"peer_analysis\": {\n      \"WETH_reaction\": \"+18.79% (5d)\",\n      \"observed_date\": \"2025-11-05\"\n    },\n    \"filing_events\": [\n      {\n        \"event_id\": 713653,\n        \"date\": \"2025-11-05\",\n        \"source\": \"WRDS_FUNDQ\",\n        \"impact_assessment\": \"최근 공시로 단기",
+        "adapter": "{\"cutoff_date\": \"2025-11-05\", \"ticker\": \"AMPL\", \"sector\": \"Unclassified\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"WETH\", \"unclassified_basket\"], \"evidence_events_cited\": [713653, 722066], \"temporal_cutoff_verified\": true, \"summary_ko\": \"AMPL의 최근 5거래일 수익률은 -1.03%, 20일 일간 변동성은 2.31%입니다. WETH의 이전 공시 후 5일 수익률은 18.79%였고 비교 지수의 최근 5일 변동률은 -3.83%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "1295737",
+        "cutoff_date": "2025-11-12",
+        "ticker": "030520",
+        "reference": {
+          "cutoff_date": "2025-11-12",
+          "ticker": "030520",
+          "sector": "Unclassified",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "357120",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            1295737,
+            1295644
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "030520의 최근 5거래일 수익률은 2.42%, 20일 일간 변동성은 2.38%입니다. 357120의 이전 공시 후 5일 수익률은 -0.34%였고 비교 지수의 최근 5일 변동률은 2.24%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"안정적 상승 국면\",\n    \"key_indicators\": {\n      \"short_term_momentum\": \"양전환 (1일 5.39% vs 5일 2.42%)\",\n      \"volatility\": \"정상 범위 (5일 3.1%, 20일 2.38%)\",\n      \"sector_relation\": \"동종 섹터 대비 약세 (5일 -0.18%, 20일 -0.20%)\"\n    },\n    \"event_impact_prediction\": {\n      \"immediate_reaction\": {\n        \"peer_company_impact\": \"소폭 하락 (-0.34%) 예상\",\n        \"timeframe\": \"5일 내\"\n      },\n      \"sector_level_impact\": {\n        \"sector_movement\": \"약 2.24% 상승 예상\",\n        \"timeframe\": \"5일 내\"\n      }\n    },\n    \"data_sources\": [\n      \"OPENDART (2025-11-12)\",\n      \"OPENDART (2025-10-15)\"\n    ],\n    \"confidence_level\": \"중간 (70%)\",\n    \"recommendation\": \"단기 trading 기회 존재, but 동종 섹터 대비 약세 고려 필요\"\n  }\n}\n```",
+        "adapter": "{\"cutoff_date\": \"2025-11-12\", \"ticker\": \"030520\", \"sector\": \"Unclassified\", \"market_regime\": \"TRANSITION\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"357120\", \"unclassified_basket\"], \"evidence_events_cited\": [1295737, 1295644], \"temporal_cutoff_verified\": true, \"summary_ko\": \"030520의 최근 5거래일 수익률은 2.42%, 20일 일간 변동성은 2.38%입니다. 357120의 이전 공시 후 5일 수익률은 -0.34%였고 비교 지수의 최근 5일 변동률은 2.24%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "1296450",
+        "cutoff_date": "2025-11-14",
+        "ticker": "327260",
+        "reference": {
+          "cutoff_date": "2025-11-14",
+          "ticker": "327260",
+          "sector": "Unclassified",
+          "market_regime": "STRESS",
+          "event_impact_direction": "VOL_EXPANSION",
+          "graph_neighbors_cited": [
+            "357120",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            1296450,
+            1295644
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "327260의 최근 5거래일 수익률은 -5.96%, 20일 일간 변동성은 5.42%입니다. 357120의 이전 공시 후 5일 수익률은 -0.34%였고 비교 지수의 최근 5일 변동률은 1.77%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"하락 국면\",\n    \"forecast\": {\n      \"short_term\": {\n        \"direction\": \"하락 지속 가능성 높음\",\n        \"confidence\": \"high\",\n        \"basis\": [\n          \"1일, 5일, 20일 수익률 모두 음(-)\",\n          \"20일 변동성 대비 하락률(dd_20d) -16.02%로 큰 폭 조정\",\n          \"섹터 상대적 약세(sector_rel_20d -11.46%)\"\n        ]\n      },\n      \"medium_term\": {\n        \"direction\": \"회복 가능성 있으나 제한적\",\n        \"confidence\": \"medium\",\n        \"basis\": [\n          \"시장 동기화율(market_sync_20d) 22.76%로 시장 대비 낮은 연동성\",\n          \"2-hop 섹터 ETF 5일간 소폭 상승(+1.77%)으로 부분적 지지 가능성\"\n        ]\n      }\n    },\n    \"event_impact_prediction\": {\n      \"upcoming_events\": [\n        {\n          \"event_id\": 1296450,\n          \"expected_impact\": \"부정적\",\n          \"timeline\": \"2025-11-14 공시 즉시\",\n          \"reason\": \"최근 20일간의 하락 추세와 변동성 확대와 연관성 있을 가능성\"\n        }\n      ],\n      \"peer_company_reaction\": {\n        \"event_id\": 129",
+        "adapter": "{\"cutoff_date\": \"2025-11-14\", \"ticker\": \"327260\", \"sector\": \"Unclassified\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"357120\", \"unclassified_basket\"], \"evidence_events_cited\": [1296450, 1295644], \"temporal_cutoff_verified\": true, \"summary_ko\": \"327260의 최근 5거래일 수익률은 -5.96%, 20일 일간 변동성은 5.42%입니다. 357120의 이전 공시 후 5일 수익률은 -0.34%였고 비교 지수의 최근 5일 변동률은 1.77%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "156532",
+        "cutoff_date": "2025-05-06",
+        "ticker": "MTW",
+        "reference": {
+          "cutoff_date": "2025-05-06",
+          "ticker": "MTW",
+          "sector": "Industrials",
+          "market_regime": "STRESS",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "GBX",
+            "equal_weight_sector"
+          ],
+          "evidence_events_cited": [
+            156532,
+            643196
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "MTW의 최근 5거래일 수익률은 3.73%, 20일 일간 변동성은 3.49%입니다. GBX의 이전 공시 후 5일 수익률은 -8.67%였고 비교 지수의 최근 5일 변동률은 1.39%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"단기 조정 국면\",\n    \"key_metrics\": {\n      \"short_term_trend\": {\n        \"ret_1d\": -1.30,\n        \"ret_5d\": 3.73,\n        \"vol_5d\": 2.59,\n        \"interpretation\": \"1일 수익률 하락했으나 5일 기준으로는 상승세. 단기 변동성 존재\"\n      },\n      \"medium_term_trend\": {\n        \"ret_20d\": 12.40,\n        \"dd_20d\": -1.88,\n        \"vol_20d\": 3.49,\n        \"interpretation\": \"20일 기준으로는 꾸준한 상승세 유지. 하락폭 제한적\"\n      },\n      \"market_correlation\": {\n        \"market_sync_20d\": 0.91,\n        \"interpretation\": \"시장과의 높은 동조화율로 시스템적 영향 가능성\"\n      }\n    },\n    \"sector_analysis\": {\n      \"sector_rel_5d\": 2.34,\n      \"sector_rel_20d\": 0.99,\n      \"sector_etf_move\": 1.39,\n      \"interpretation\": \"산업섹터 대비 단기 초과수익 발생. 섹터 ETF도 동반 상승\"\n    },\n    \"peer_comparison\": {\n      \"peer_ticker\": \"GBX\",\n      \"peer_reaction\": -8.67,\n      \"interpretation\": \"동종업체 GBX 대비",
+        "adapter": "{\"cutoff_date\": \"2025-05-06\", \"ticker\": \"MTW\", \"sector\": \"Industrials\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"GBX\", \"equal_weight_sector\"], \"evidence_events_cited\": [156532, 643196], \"temporal_cutoff_verified\": true, \"summary_ko\": \"MTW의 최근 5거래일 수익률은 3.73%, 20일 일간 변동성은 3.49%입니다. GBX의 이전 공시 후 5일 수익률은 -8.67%였고 비교 지수의 최근 5일 변동률은 1.39%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "992611",
+        "cutoff_date": "2025-07-22",
+        "ticker": "WNEB",
+        "reference": {
+          "cutoff_date": "2025-07-22",
+          "ticker": "WNEB",
+          "sector": "Financials",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "RFL",
+            "equal_weight_sector"
+          ],
+          "evidence_events_cited": [
+            992611,
+            677323
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "WNEB의 최근 5거래일 수익률은 4.64%, 20일 일간 변동성은 2.34%입니다. RFL의 이전 공시 후 5일 수익률은 -23.79%였고 비교 지수의 최근 5일 변동률은 4.17%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"상승 국면\",\n    \"근거\": [\n      \"1일 수익률(0.010956)과 5일 수익률(0.046391)이 양수를 기록하며 단기적으로 상승세를 보이고 있습니다.\",\n      \"20일 수익률(0.156035)이 상당히 높아 중장기적으로도 강한 상승세를 유지하고 있습니다.\",\n      \"20일 변동성(0.023417)이 비교적 낮아 안정적인 상승 국면으로 판단됩니다.\",\n      \"섹터 상대 수익률(20일 기준 0.063456)이 시장 평균보다 높아 해당 섹터의 강세를 반영합니다.\"\n    ],\n    \"향후_공시_충격_예측\": {\n      \"예측\": \"부정적 충격 가능성\",\n      \"근거\": [\n        \"1-hop 이벤트(event_id: 677323)에서 5일 반응 수익률이 -0.237864로 큰 하락을 보였습니다.\",\n        \"해당 이벤트는 2025-06-11에 관찰되었으며, 아직 완전히 회복되지 않은 것으로 보입니다.\",\n        \"최근 공시(2025-07-22)가 있었으나, 이전 이벤트의 영향이 지속될 가능성이 있습니다.\"\n      ]\n    },\n    \"추가_고려사항\": [\n      \"시장 동기화율(0.464326)이 0.5 미만으로 시장 전체와의 연동성이 완벽하지 않아 개별",
+        "adapter": "{\"cutoff_date\": \"2025-07-22\", \"ticker\": \"WNEB\", \"sector\": \"Financials\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"RFL\", \"equal_weight_sector\"], \"evidence_events_cited\": [992611, 677323], \"temporal_cutoff_verified\": true, \"summary_ko\": \"WNEB의 최근 5거래일 수익률은 4.64%, 20일 일간 변동성은 2.34%입니다. RFL의 이전 공시 후 5일 수익률은 -23.79%였고 비교 지수의 최근 5일 변동률은 4.17%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "1143327",
+        "cutoff_date": "2025-03-06",
+        "ticker": "CLAR",
+        "reference": {
+          "cutoff_date": "2025-03-06",
+          "ticker": "CLAR",
+          "sector": "Industrials",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "VOL_EXPANSION",
+          "graph_neighbors_cited": [
+            "RM",
+            "equal_weight_sector"
+          ],
+          "evidence_events_cited": [
+            1143327,
+            1156854
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "CLAR의 최근 5거래일 수익률은 -6.17%, 20일 일간 변동성은 1.91%입니다. RM의 이전 공시 후 5일 수익률은 -3.65%였고 비교 지수의 최근 5일 변동률은 -3.17%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"하락 국면\",\n    \"forecast\": {\n      \"short_term\": {\n        \"direction\": \"하락 지속 가능성 높음\",\n        \"confidence\": \"high\",\n        \"key_factors\": [\n          \"1-hop 피어(RM)의 부정적 반응(-3.65%)\",\n          \"섹터 ETF 5일 하락(-3.17%)\",\n          \"20일 DD -14.63%로 강한 하락 추세\"\n        ]\n      },\n      \"upcoming_disclosures\": [\n        {\n          \"event_id\": 1143327,\n          \"date\": \"2025-03-06\",\n          \"source\": \"WRDS_FUNDQ\",\n          \"expected_impact\": \"중간 이상\",\n          \"reason\": \"최근 공시로 시장이 이미 부분 반영했을 가능성 있음\"\n        },\n        {\n          \"event_id\": 1156854,\n          \"date\": \"2025-02-05\",\n          \"source\": \"WRDS_FUNDQ\",\n          \"expected_impact\": \"낮음\",\n          \"reason\": \"이미 1-hop 피어 반응으로 어느 정도 가격 반영됨\"\n        }\n      ]\n    },\n    \"supporting_data\": {\n      \"price_momentum\": {\n        \"1d\": -0.93%,\n        \"5d\": -6.17%,\n        \"20d\": -10.88%\n      },\n      \"vol",
+        "adapter": "{\"cutoff_date\": \"2025-03-06\", \"ticker\": \"CLAR\", \"sector\": \"Industrials\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"RM\", \"equal_weight_sector\"], \"evidence_events_cited\": [1143327, 1156854], \"temporal_cutoff_verified\": true, \"summary_ko\": \"CLAR의 최근 5거래일 수익률은 -6.17%, 20일 일간 변동성은 1.91%입니다. RM의 이전 공시 후 5일 수익률은 -3.65%였고 비교 지수의 최근 5일 변동률은 -3.17%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "1294550",
+        "cutoff_date": "2025-08-14",
+        "ticker": "355150",
+        "reference": {
+          "cutoff_date": "2025-08-14",
+          "ticker": "355150",
+          "sector": "Unclassified",
+          "market_regime": "STRESS",
+          "event_impact_direction": "VOL_EXPANSION",
+          "graph_neighbors_cited": [
+            "451800",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            1294550,
+            1293098
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "355150의 최근 5거래일 수익률은 -4.72%, 20일 일간 변동성은 2.55%입니다. 451800의 이전 공시 후 5일 수익률은 1.13%였고 비교 지수의 최근 5일 변동률은 0.24%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"하락 국면\",\n    \"근거\": [\n      \"1일 수익률(ret_1d)이 0.0으로 전일 대비 변동이 없음\",\n      \"5일 수익률(ret_5d)이 -4.717%로 단기 하락 추세 지속\",\n      \"20일 수익률(ret_20d)이 -17.618%로 중장기 하락 심화\",\n      \"20일 변동성(vol_20d)이 0.025518로 시장 불확실성 높음\",\n      \"20일Drawer Adjustment(dd_20d)가 -13.379%로 강한 하락 압력 존재\"\n    ],\n    \"sector_analysis\": {\n      \"상대수익률\": {\n        \"5일\": \"-4.956% (동종섹터 대비 추가 하락)\",\n        \"20일\": \"-16.4225% (동종섹터 대비 지속적 약세)\"\n      },\n      \"시장연동성\": \"20일 시장동기화율 37.311%로 부분적 연동\"\n    },\n    \"공시_충격_예측\": {\n      \"1-hop_이벤트\": {\n        \"이벤트ID\": 1293098,\n        \"유형\": \"동종업체 관련 공시\",\n        \"예상영향\": \"5일간 +1.125% 반응 관측됨 (2025-08-13 기준)\",\n        \"리스크\": \"동종업체와의 상관관계로 추가 하락 가능성",
+        "adapter": "{\"cutoff_date\": \"2025-08-14\", \"ticker\": \"355150\", \"sector\": \"Unclassified\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"451800\", \"unclassified_basket\"], \"evidence_events_cited\": [1294550, 1293098], \"temporal_cutoff_verified\": true, \"summary_ko\": \"355150의 최근 5거래일 수익률은 -4.72%, 20일 일간 변동성은 2.55%입니다. 451800의 이전 공시 후 5일 수익률은 1.13%였고 비교 지수의 최근 5일 변동률은 0.24%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "668689",
+        "cutoff_date": "2025-04-28",
+        "ticker": "BMRC",
+        "reference": {
+          "cutoff_date": "2025-04-28",
+          "ticker": "BMRC",
+          "sector": "Financials",
+          "market_regime": "STRESS",
+          "event_impact_direction": "LOW_IMPACT",
+          "graph_neighbors_cited": [
+            "LIQT",
+            "equal_weight_sector"
+          ],
+          "evidence_events_cited": [
+            668689,
+            1161887
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "BMRC의 최근 5거래일 수익률은 5.59%, 20일 일간 변동성은 3.15%입니다. LIQT의 이전 공시 후 5일 수익률은 -2.50%였고 비교 지수의 최근 5일 변동률은 6.05%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"조정 국면\",\n    \"key_metrics\": {\n      \"short_term_trend\": \"상승 (5일 수익률 +5.59%)\",\n      \"medium_term_trend\": \"하락 (20일 수익률 -4.55%)\",\n      \"volatility\": \"보통 (20일 변동성 3.15%)\",\n      \"drawdown\": \"주의 (20일 최대낙폭 -5.20%)\"\n    },\n    \"sector_relation\": {\n      \"vs_sector_5d\": \"하위 성과 (-0.46%)\",\n      \"vs_sector_20d\": \"하위 성과 (-2.93%)\",\n      \"market_correlation\": \"높음 (20일 동기화율 73.39%)\"\n    },\n    \"peer_analysis\": {\n      \"direct_peer_LIQT\": {\n        \"reaction\": \"부정적 (-2.50%)\",\n        \"event_impact\": \"2025-04-28 공시 관련\"\n      }\n    },\n    \"sector_movement\": {\n      \"equal_weight_sector\": \"강세 (5일 +6.05%)\"\n    },\n    \"upcoming_events\": [\n      {\n        \"event_id\": 668689,\n        \"date\": \"2025-04-28\",\n        \"source\": \"WRDS_FUNDQ\",\n        \"expected_impact\": \"",
+        "adapter": "{\"cutoff_date\": \"2025-04-28\", \"ticker\": \"BMRC\", \"sector\": \"Financials\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"LIQT\", \"equal_weight_sector\"], \"evidence_events_cited\": [668689, 1161887], \"temporal_cutoff_verified\": true, \"summary_ko\": \"BMRC의 최근 5거래일 수익률은 5.59%, 20일 일간 변동성은 3.15%입니다. LIQT의 이전 공시 후 5일 수익률은 -2.50%였고 비교 지수의 최근 5일 변동률은 6.05%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "694542",
+        "cutoff_date": "2024-11-15",
+        "ticker": "BGLC",
+        "reference": {
+          "cutoff_date": "2024-11-15",
+          "ticker": "BGLC",
+          "sector": "Unclassified",
+          "market_regime": "STRESS",
+          "event_impact_direction": "VOL_EXPANSION",
+          "graph_neighbors_cited": [
+            "OVLY",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            694542,
+            836978
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "BGLC의 최근 5거래일 수익률은 -14.46%, 20일 일간 변동성은 3.15%입니다. OVLY의 이전 공시 후 5일 수익률은 -1.53%였고 비교 지수의 최근 5일 변동률은 -6.02%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"하락 국면\",\n    \"근거\": [\n      \"1일 수익률(-6.25%), 5일 수익률(-14.46%), 20일 수익률(-19.16%) 등 단기~중기 지표 모두 하락 추세\",\n      \"20일 변동성(0.0315)이 5일 변동성(0.0182)보다 높아 불안정성 증가\",\n      \"20일 최대하락폭(DD)이 -22.86%로 심각한 조정 국면\"\n    ],\n    \"공시 충격 예측\": {\n      \"1-hop_영향\": {\n        \"피어기업(OVLY) 반응\": \"5일간 -1.53% 추가 하락\",\n        \"발생 이벤트\": \"2024-10-18 공시(이벤트 ID 836978)\",\n        \"관측일\": \"2024-11-15\"\n      },\n      \"2-hop_영향\": {\n        \"섹터 ETF/인덱스 동향\": \"5일간 -6.02% 하락\",\n        \"섹터 분류\": \"Unclassified\"\n      },\n      \"시장 동조화\": \"20일 기준 10.29%의 시장 연동성 존재\"\n    },\n    \"리스크 요인\": [\n      \"미분류 섹터로 인한 비교 분석의 한계\",\n      \"공시 이벤트(694542)의 구체적 내용 미확인\",\n      \"변동성 지표(vol_z20)가 -38.83%로 비정상적 패턴",
+        "adapter": "{\"cutoff_date\": \"2024-11-15\", \"ticker\": \"BGLC\", \"sector\": \"Unclassified\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"OVLY\", \"unclassified_basket\"], \"evidence_events_cited\": [694542, 836978], \"temporal_cutoff_verified\": true, \"summary_ko\": \"BGLC의 최근 5거래일 수익률은 -14.46%, 20일 일간 변동성은 3.15%입니다. OVLY의 이전 공시 후 5일 수익률은 -1.53%였고 비교 지수의 최근 5일 변동률은 -6.02%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "1307727",
+        "cutoff_date": "2024-11-14",
+        "ticker": "004150",
+        "reference": {
+          "cutoff_date": "2024-11-14",
+          "ticker": "004150",
+          "sector": "Unclassified",
+          "market_regime": "CALM",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "432320",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            1307727,
+            1287749
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "004150의 최근 5거래일 수익률은 -7.00%, 20일 일간 변동성은 1.07%입니다. 432320의 이전 공시 후 5일 수익률은 0.23%였고 비교 지수의 최근 5일 변동률은 -5.59%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"조정 국면\",\n    \"prediction\": \"단기적인 공시 충격 가능성 낮음\",\n    \"key_metrics\": {\n      \"price_performance\": {\n        \"1d\": \"소폭 상승(+0.24%)\",\n        \"5d\": \"약세 지속(-7.00%)\",\n        \"20d\": \"장기 약세(-9.19%)\"\n      },\n      \"volatility\": {\n        \"5d\": \"평균 대비 높은 변동성\",\n        \"20d\": \"정상 수준 회복\"\n      },\n      \"sector_relation\": {\n        \"5d\": \"동종 섹터 대비 약세\",\n        \"20d\": \"동종 섹터 대비 지속적 약세\"\n      }\n    },\n    \"event_impact\": {\n      \"recent_events\": [\n        {\n          \"event_id\": 1307727,\n          \"type\": \"EPS 공시\",\n          \"date\": \"2024-11-14\",\n          \"impact_assessment\": \"아직 시장 반영 미흡\"\n        },\n        {\n          \"event_id\": 1287749,\n          \"type\": \"기업 이벤트\",\n          \"date\": \"2024-10-16\",\n          \"impact_assessment\": \"5일간 소폭 긍정적 반응\"\n        }\n      ],\n      \"sector_movement\": \"동종 섹터 5일간 -5.59% 하락\"\n    },\n    \"technical_indicators\": {\n      \"market",
+        "adapter": "{\"cutoff_date\": \"2024-11-14\", \"ticker\": \"004150\", \"sector\": \"Unclassified\", \"market_regime\": \"TRANSITION\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"432320\", \"unclassified_basket\"], \"evidence_events_cited\": [1307727, 1287749], \"temporal_cutoff_verified\": true, \"summary_ko\": \"004150의 최근 5거래일 수익률은 -7.00%, 20일 일간 변동성은 1.07%입니다. 432320의 이전 공시 후 5일 수익률은 0.23%였고 비교 지수의 최근 5일 변동률은 -5.59%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      },
+      {
+        "id": "690805",
+        "cutoff_date": "2025-08-06",
+        "ticker": "VIR",
+        "reference": {
+          "cutoff_date": "2025-08-06",
+          "ticker": "VIR",
+          "sector": "Unclassified",
+          "market_regime": "TRANSITION",
+          "event_impact_direction": "SHOCK",
+          "graph_neighbors_cited": [
+            "NRIX",
+            "unclassified_basket"
+          ],
+          "evidence_events_cited": [
+            690805,
+            697035
+          ],
+          "temporal_cutoff_verified": true,
+          "summary_ko": "VIR의 최근 5거래일 수익률은 -3.05%, 20일 일간 변동성은 2.34%입니다. NRIX의 이전 공시 후 5일 수익률은 -5.77%였고 비교 지수의 최근 5일 변동률은 -1.79%입니다.",
+          "disclaimer": "본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다."
+        },
+        "base": "```json\n{\n  \"analysis\": {\n    \"market_phase\": \"하락 국면\",\n    \"forecast\": {\n      \"short_term\": {\n        \"direction\": \"하락 지속 가능성 높음\",\n        \"confidence\": \"high\",\n        \"basis\": [\n          \"1일/5일/20일 수익률 모두 음(-)\",\n          \"20일 변동성 대비 실제 하락폭(-14.33%)이 크게 나타남\",\n          \"섹터 상대적 성과도 하락(-13.27%)\"\n        ]\n      },\n      \"medium_term\": {\n        \"direction\": \"회복 가능성 제한적\",\n        \"confidence\": \"medium\",\n        \"basis\": [\n          \"시장 동기화율 75.24%로 높은 연관성\",\n          \"2-hop 섹터 ETF도 5일간 -1.79% 하락\"\n        ]\n      }\n    },\n    \"event_impact_prediction\": {\n      \"upcoming_disclosure\": {\n        \"event_id\": 697035,\n        \"expected_effect\": \"부정적 영향 우려\",\n        \"reason\": [\n          \"동종 이벤트(1-hop)에서 -5.77% 반응 관측\",\n          \"최근 공시일(2025-07-09) 이후 추가 하락 발생\"\n        ]\n      },\n      \"sector_risk\": {\n        \"level\": \"high\",\n        \"factor\": \"unclassified sector 특성상 정보 비대칭 심화\"\n      }\n    },\n    \"key_metrics\": {\n      \"volatility_signal\": \"",
+        "adapter": "{\"cutoff_date\": \"2025-08-06\", \"ticker\": \"VIR\", \"sector\": \"Unclassified\", \"market_regime\": \"STRESS\", \"event_impact_direction\": \"LOW_IMPACT\", \"graph_neighbors_cited\": [\"NRIX\", \"unclassified_basket\"], \"evidence_events_cited\": [690805, 697035], \"temporal_cutoff_verified\": true, \"summary_ko\": \"VIR의 최근 5거래일 수익률은 -3.05%, 20일 일간 변동성은 2.34%입니다. NRIX의 이전 공시 후 5일 수익률은 -5.77%였고 비교 지수의 최근 5일 변동률은 -1.79%입니다.\", \"disclaimer\": \"본 리포트는 시계열·이벤트 그래프 기반 해석용이며 투자자문·매매권유가 아닙니다.\"}"
+      }
+    ],
+    "synthetic": false,
+    "window": [
+      "2024-10-01",
+      "2025-12-31"
+    ]
+  },
+  "commerce": {
+    "fashion": {
+      "domain": "fashion",
+      "name": "이커머스 패션몰",
+      "cutoff_date": "2025-12-31",
+      "series": [
+        {
+          "date": "2025-12-02",
+          "gmv": 70572522,
+          "inventory_turnover": 0.0839,
+          "churn_rate": 1.5999,
+          "dau": 24542,
+          "conversion_rate": 3.6761,
+          "refund_rate": 6.7245
+        },
+        {
+          "date": "2025-12-03",
+          "gmv": 121741497,
+          "inventory_turnover": 0.1274,
+          "churn_rate": 1.6069,
+          "dau": 42486,
+          "conversion_rate": 5.1678,
+          "refund_rate": 7.1586
+        },
+        {
+          "date": "2025-12-04",
+          "gmv": 66481749,
+          "inventory_turnover": 0.0876,
+          "churn_rate": 1.7538,
+          "dau": 25701,
+          "conversion_rate": 3.5018,
+          "refund_rate": 6.0139
+        },
+        {
+          "date": "2025-12-05",
+          "gmv": 69446555,
+          "inventory_turnover": 0.0922,
+          "churn_rate": 1.7749,
+          "dau": 24712,
+          "conversion_rate": 3.2992,
+          "refund_rate": 5.8575
+        },
+        {
+          "date": "2025-12-06",
+          "gmv": 73451995,
+          "inventory_turnover": 0.0941,
+          "churn_rate": 1.7187,
+          "dau": 23337,
+          "conversion_rate": 3.2049,
+          "refund_rate": 6.0312
+        },
+        {
+          "date": "2025-12-07",
+          "gmv": 75500491,
+          "inventory_turnover": 0.0918,
+          "churn_rate": 1.628,
+          "dau": 22619,
+          "conversion_rate": 3.2909,
+          "refund_rate": 6.4059
+        },
+        {
+          "date": "2025-12-08",
+          "gmv": 74184966,
+          "inventory_turnover": 0.0872,
+          "churn_rate": 1.5744,
+          "dau": 23143,
+          "conversion_rate": 3.4989,
+          "refund_rate": 6.7114
+        },
+        {
+          "date": "2025-12-09",
+          "gmv": 70730074,
+          "inventory_turnover": 0.0841,
+          "churn_rate": 1.6037,
+          "dau": 24596,
+          "conversion_rate": 3.6837,
+          "refund_rate": 6.7385
+        },
+        {
+          "date": "2025-12-10",
+          "gmv": 48307212,
+          "inventory_turnover": 0.0358,
+          "churn_rate": 2.0411,
+          "dau": 24686,
+          "conversion_rate": 3.0883,
+          "refund_rate": 24.6756
+        },
+        {
+          "date": "2025-12-11",
+          "gmv": 68463710,
+          "inventory_turnover": 0.0901,
+          "churn_rate": 1.8006,
+          "dau": 26378,
+          "conversion_rate": 3.5982,
+          "refund_rate": 6.19
+        },
+        {
+          "date": "2025-12-12",
+          "gmv": 71994816,
+          "inventory_turnover": 0.0954,
+          "churn_rate": 1.835,
+          "dau": 25582,
+          "conversion_rate": 3.4231,
+          "refund_rate": 6.084
+        },
+        {
+          "date": "2025-12-13",
+          "gmv": 76221620,
+          "inventory_turnover": 0.0975,
+          "churn_rate": 1.7841,
+          "dau": 24284,
+          "conversion_rate": 3.3395,
+          "refund_rate": 6.2774
+        },
+        {
+          "date": "2025-12-14",
+          "gmv": 78116589,
+          "inventory_turnover": 0.095,
+          "churn_rate": 1.6898,
+          "dau": 23513,
+          "conversion_rate": 3.418,
+          "refund_rate": 6.6384
+        },
+        {
+          "date": "2025-12-15",
+          "gmv": 76293462,
+          "inventory_turnover": 0.0899,
+          "churn_rate": 1.6242,
+          "dau": 23864,
+          "conversion_rate": 3.6014,
+          "refund_rate": 6.8988
+        },
+        {
+          "date": "2025-12-16",
+          "gmv": 72045624,
+          "inventory_turnover": 0.0858,
+          "churn_rate": 1.6347,
+          "dau": 25046,
+          "conversion_rate": 3.7477,
+          "refund_rate": 6.8555
+        },
+        {
+          "date": "2025-12-17",
+          "gmv": 43765068,
+          "inventory_turnover": 0.0625,
+          "churn_rate": 3.2472,
+          "dau": 20100,
+          "conversion_rate": 2.0931,
+          "refund_rate": 6.8504
+        },
+        {
+          "date": "2025-12-18",
+          "gmv": 67790726,
+          "inventory_turnover": 0.0892,
+          "churn_rate": 1.7847,
+          "dau": 26148,
+          "conversion_rate": 3.5654,
+          "refund_rate": 6.1302
+        },
+        {
+          "date": "2025-12-19",
+          "gmv": 70395322,
+          "inventory_turnover": 0.0934,
+          "churn_rate": 1.7973,
+          "dau": 25036,
+          "conversion_rate": 3.3453,
+          "refund_rate": 5.9418
+        },
+        {
+          "date": "2025-12-20",
+          "gmv": 73912059,
+          "inventory_turnover": 0.0947,
+          "churn_rate": 1.7295,
+          "dau": 23494,
+          "conversion_rate": 3.2273,
+          "refund_rate": 6.0721
+        },
+        {
+          "date": "2025-12-21",
+          "gmv": 75409516,
+          "inventory_turnover": 0.0917,
+          "churn_rate": 1.6259,
+          "dau": 22588,
+          "conversion_rate": 3.2864,
+          "refund_rate": 6.3978
+        },
+        {
+          "date": "2025-12-22",
+          "gmv": 73555265,
+          "inventory_turnover": 0.0864,
+          "churn_rate": 1.5595,
+          "dau": 22928,
+          "conversion_rate": 3.4683,
+          "refund_rate": 6.6555
+        },
+        {
+          "date": "2025-12-23",
+          "gmv": 69646939,
+          "inventory_turnover": 0.0828,
+          "churn_rate": 1.5781,
+          "dau": 24226,
+          "conversion_rate": 3.6311,
+          "refund_rate": 6.6423
+        },
+        {
+          "date": "2025-12-24",
+          "gmv": 121300156,
+          "inventory_turnover": 0.1269,
+          "churn_rate": 1.6014,
+          "dau": 42348,
+          "conversion_rate": 5.1511,
+          "refund_rate": 7.1344
+        },
+        {
+          "date": "2025-12-25",
+          "gmv": 66955221,
+          "inventory_turnover": 0.0882,
+          "churn_rate": 1.765,
+          "dau": 25862,
+          "conversion_rate": 3.5248,
+          "refund_rate": 6.0559
+        },
+        {
+          "date": "2025-12-26",
+          "gmv": 70571858,
+          "inventory_turnover": 0.0936,
+          "churn_rate": 1.8014,
+          "dau": 25096,
+          "conversion_rate": 3.3539,
+          "refund_rate": 5.9575
+        },
+        {
+          "date": "2025-12-27",
+          "gmv": 75076701,
+          "inventory_turnover": 0.0961,
+          "churn_rate": 1.757,
+          "dau": 23892,
+          "conversion_rate": 3.2839,
+          "refund_rate": 6.1756
+        },
+        {
+          "date": "2025-12-28",
+          "gmv": 77404602,
+          "inventory_turnover": 0.0942,
+          "churn_rate": 1.673,
+          "dau": 23269,
+          "conversion_rate": 3.3834,
+          "refund_rate": 6.5751
+        },
+        {
+          "date": "2025-12-29",
+          "gmv": 76110768,
+          "inventory_turnover": 0.0896,
+          "churn_rate": 1.6199,
+          "dau": 23801,
+          "conversion_rate": 3.5925,
+          "refund_rate": 6.8826
+        },
+        {
+          "date": "2025-12-30",
+          "gmv": 72417017,
+          "inventory_turnover": 0.0863,
+          "churn_rate": 1.6435,
+          "dau": 25173,
+          "conversion_rate": 3.7658,
+          "refund_rate": 6.8885
+        },
+        {
+          "date": "2025-12-31",
+          "gmv": 126049951,
+          "inventory_turnover": 0.1319,
+          "churn_rate": 1.6605,
+          "dau": 43828,
+          "conversion_rate": 5.33,
+          "refund_rate": 7.3942
+        }
+      ],
+      "events": [
+        {
+          "id": "CT-FASHION-20251203",
+          "date": "2025-12-03",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FASHION-20251210",
+          "date": "2025-12-10",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FASHION-20251217",
+          "date": "2025-12-17",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FASHION-20251224",
+          "date": "2025-12-24",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FASHION-20251231",
+          "date": "2025-12-31",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        }
+      ],
+      "report": "2025-12-31 프로모션 당일 거래액 지표가 직전 14일 중앙값 72,986,141.0원 대비 126,049,951원까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-FASHION-20251231]\n2025-12-24 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 24,255.0명 대비 42,348명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-FASHION-20251224]\n2025-12-17 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 1.7043% 대비 3.2472%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-FASHION-20251217]\n2025-12-10 물류지연 당일 환불률 지표가 직전 14일 중앙값 6.4836% 대비 24.6756%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-FASHION-20251210]\n2025-12-03 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 24,351.0명 대비 42,486명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-FASHION-20251203]",
+      "synthetic": true,
+      "anomalies": [
+        {
+          "date": "2025-12-03",
+          "metric": "gmv",
+          "baseline": 73357586.5,
+          "value": 121741497,
+          "z": 10.74,
+          "event_id": "CT-FASHION-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "inventory_turnover",
+          "baseline": 0.092,
+          "value": 0.1274,
+          "z": 6.45,
+          "event_id": "CT-FASHION-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "dau",
+          "baseline": 24351.0,
+          "value": 42486,
+          "z": 11.93,
+          "event_id": "CT-FASHION-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "conversion_rate",
+          "baseline": 3.4691,
+          "value": 5.1678,
+          "z": 7.99,
+          "event_id": "CT-FASHION-20251203"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "gmv",
+          "baseline": 73818480.5,
+          "value": 48307212,
+          "z": -5.43,
+          "event_id": "CT-FASHION-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "inventory_turnover",
+          "baseline": 0.092,
+          "value": 0.0358,
+          "z": -9.36,
+          "event_id": "CT-FASHION-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "churn_rate",
+          "baseline": 1.6642,
+          "value": 2.0411,
+          "z": 3.8,
+          "event_id": "CT-FASHION-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "refund_rate",
+          "baseline": 6.4836,
+          "value": 24.6756,
+          "z": 43.93,
+          "event_id": "CT-FASHION-20251210"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "gmv",
+          "baseline": 72748809.5,
+          "value": 43765068,
+          "z": -5.77,
+          "event_id": "CT-FASHION-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "inventory_turnover",
+          "baseline": 0.091,
+          "value": 0.0625,
+          "z": -4.92,
+          "event_id": "CT-FASHION-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "churn_rate",
+          "baseline": 1.7043,
+          "value": 3.2472,
+          "z": 13.02,
+          "event_id": "CT-FASHION-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "conversion_rate",
+          "baseline": 3.461,
+          "value": 2.0931,
+          "z": -6.11,
+          "event_id": "CT-FASHION-20251217"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "gmv",
+          "baseline": 72020220.0,
+          "value": 121300156,
+          "z": 9.57,
+          "event_id": "CT-FASHION-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "inventory_turnover",
+          "baseline": 0.09,
+          "value": 0.1269,
+          "z": 5.59,
+          "event_id": "CT-FASHION-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "dau",
+          "baseline": 24255.0,
+          "value": 42348,
+          "z": 14.92,
+          "event_id": "CT-FASHION-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "conversion_rate",
+          "baseline": 3.4205,
+          "value": 5.1511,
+          "z": 7.24,
+          "event_id": "CT-FASHION-20251224"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "gmv",
+          "baseline": 72986141.0,
+          "value": 126049951,
+          "z": 12.52,
+          "event_id": "CT-FASHION-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "inventory_turnover",
+          "baseline": 0.0907,
+          "value": 0.1319,
+          "z": 7.32,
+          "event_id": "CT-FASHION-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "dau",
+          "baseline": 24059.0,
+          "value": 43828,
+          "z": 12.4,
+          "event_id": "CT-FASHION-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "conversion_rate",
+          "baseline": 3.4259,
+          "value": 5.33,
+          "z": 9.12,
+          "event_id": "CT-FASHION-20251231"
+        }
+      ]
+    },
+    "food": {
+      "domain": "food",
+      "name": "B2B 식자재 유통",
+      "cutoff_date": "2025-12-31",
+      "series": [
+        {
+          "date": "2025-12-02",
+          "gmv": 181332176,
+          "inventory_turnover": 0.597,
+          "churn_rate": 0.4235,
+          "dau": 2793,
+          "conversion_rate": 25.2074,
+          "refund_rate": 1.3659
+        },
+        {
+          "date": "2025-12-03",
+          "gmv": 122029500,
+          "inventory_turnover": 0.2503,
+          "churn_rate": 0.5317,
+          "dau": 2767,
+          "conversion_rate": 20.8595,
+          "refund_rate": 4.9335
+        },
+        {
+          "date": "2025-12-04",
+          "gmv": 170821161,
+          "inventory_turnover": 0.6229,
+          "churn_rate": 0.4643,
+          "dau": 2925,
+          "conversion_rate": 24.0124,
+          "refund_rate": 1.2216
+        },
+        {
+          "date": "2025-12-05",
+          "gmv": 178439065,
+          "inventory_turnover": 0.6559,
+          "churn_rate": 0.4698,
+          "dau": 2813,
+          "conversion_rate": 22.6231,
+          "refund_rate": 1.1898
+        },
+        {
+          "date": "2025-12-06",
+          "gmv": 188730821,
+          "inventory_turnover": 0.669,
+          "churn_rate": 0.4549,
+          "dau": 2656,
+          "conversion_rate": 21.9766,
+          "refund_rate": 1.2251
+        },
+        {
+          "date": "2025-12-07",
+          "gmv": 193994316,
+          "inventory_turnover": 0.6526,
+          "churn_rate": 0.431,
+          "dau": 2574,
+          "conversion_rate": 22.5658,
+          "refund_rate": 1.3012
+        },
+        {
+          "date": "2025-12-08",
+          "gmv": 190614149,
+          "inventory_turnover": 0.6203,
+          "churn_rate": 0.4168,
+          "dau": 2634,
+          "conversion_rate": 23.9924,
+          "refund_rate": 1.3633
+        },
+        {
+          "date": "2025-12-09",
+          "gmv": 181736996,
+          "inventory_turnover": 0.5984,
+          "churn_rate": 0.4245,
+          "dau": 2800,
+          "conversion_rate": 25.26,
+          "refund_rate": 1.3688
+        },
+        {
+          "date": "2025-12-10",
+          "gmv": 57690831,
+          "inventory_turnover": 0.3273,
+          "churn_rate": 0.8104,
+          "dau": 2899,
+          "conversion_rate": 6.8889,
+          "refund_rate": 4.0889
+        },
+        {
+          "date": "2025-12-11",
+          "gmv": 175913699,
+          "inventory_turnover": 0.6406,
+          "churn_rate": 0.4766,
+          "dau": 3002,
+          "conversion_rate": 24.6731,
+          "refund_rate": 1.2574
+        },
+        {
+          "date": "2025-12-12",
+          "gmv": 184986679,
+          "inventory_turnover": 0.6785,
+          "churn_rate": 0.4857,
+          "dau": 2912,
+          "conversion_rate": 23.4725,
+          "refund_rate": 1.2358
+        },
+        {
+          "date": "2025-12-13",
+          "gmv": 195847217,
+          "inventory_turnover": 0.6936,
+          "churn_rate": 0.4723,
+          "dau": 2764,
+          "conversion_rate": 22.8998,
+          "refund_rate": 1.2751
+        },
+        {
+          "date": "2025-12-14",
+          "gmv": 200716237,
+          "inventory_turnover": 0.6759,
+          "churn_rate": 0.4473,
+          "dau": 2676,
+          "conversion_rate": 23.4379,
+          "refund_rate": 1.3484
+        },
+        {
+          "date": "2025-12-15",
+          "gmv": 196031812,
+          "inventory_turnover": 0.639,
+          "churn_rate": 0.4299,
+          "dau": 2716,
+          "conversion_rate": 24.6953,
+          "refund_rate": 1.4013
+        },
+        {
+          "date": "2025-12-16",
+          "gmv": 185117229,
+          "inventory_turnover": 0.6101,
+          "churn_rate": 0.4327,
+          "dau": 2851,
+          "conversion_rate": 25.6985,
+          "refund_rate": 1.3925
+        },
+        {
+          "date": "2025-12-17",
+          "gmv": 112451912,
+          "inventory_turnover": 0.4447,
+          "churn_rate": 0.8596,
+          "dau": 2288,
+          "conversion_rate": 14.3524,
+          "refund_rate": 1.3915
+        },
+        {
+          "date": "2025-12-18",
+          "gmv": 174184503,
+          "inventory_turnover": 0.6346,
+          "churn_rate": 0.4724,
+          "dau": 2976,
+          "conversion_rate": 24.4487,
+          "refund_rate": 1.2452
+        },
+        {
+          "date": "2025-12-19",
+          "gmv": 180876868,
+          "inventory_turnover": 0.6643,
+          "churn_rate": 0.4757,
+          "dau": 2850,
+          "conversion_rate": 22.9393,
+          "refund_rate": 1.2069
+        },
+        {
+          "date": "2025-12-20",
+          "gmv": 189912928,
+          "inventory_turnover": 0.6731,
+          "churn_rate": 0.4578,
+          "dau": 2674,
+          "conversion_rate": 22.1299,
+          "refund_rate": 1.2334
+        },
+        {
+          "date": "2025-12-21",
+          "gmv": 193760562,
+          "inventory_turnover": 0.6518,
+          "churn_rate": 0.4304,
+          "dau": 2571,
+          "conversion_rate": 22.5356,
+          "refund_rate": 1.2996
+        },
+        {
+          "date": "2025-12-22",
+          "gmv": 188996167,
+          "inventory_turnover": 0.6147,
+          "churn_rate": 0.4128,
+          "dau": 2610,
+          "conversion_rate": 23.7826,
+          "refund_rate": 1.3519
+        },
+        {
+          "date": "2025-12-23",
+          "gmv": 178953940,
+          "inventory_turnover": 0.5887,
+          "churn_rate": 0.4177,
+          "dau": 2757,
+          "conversion_rate": 24.899,
+          "refund_rate": 1.3492
+        },
+        {
+          "date": "2025-12-24",
+          "gmv": 311674013,
+          "inventory_turnover": 0.9025,
+          "churn_rate": 0.4239,
+          "dau": 4820,
+          "conversion_rate": 35.3221,
+          "refund_rate": 1.4492
+        },
+        {
+          "date": "2025-12-25",
+          "gmv": 172037720,
+          "inventory_turnover": 0.6271,
+          "churn_rate": 0.4672,
+          "dau": 2944,
+          "conversion_rate": 24.1702,
+          "refund_rate": 1.2301
+        },
+        {
+          "date": "2025-12-26",
+          "gmv": 181330467,
+          "inventory_turnover": 0.6659,
+          "churn_rate": 0.4768,
+          "dau": 2856,
+          "conversion_rate": 22.9981,
+          "refund_rate": 1.2101
+        },
+        {
+          "date": "2025-12-27",
+          "gmv": 192905412,
+          "inventory_turnover": 0.6835,
+          "churn_rate": 0.4651,
+          "dau": 2719,
+          "conversion_rate": 22.5181,
+          "refund_rate": 1.2544
+        },
+        {
+          "date": "2025-12-28",
+          "gmv": 198886825,
+          "inventory_turnover": 0.6696,
+          "churn_rate": 0.4429,
+          "dau": 2649,
+          "conversion_rate": 23.2006,
+          "refund_rate": 1.3356
+        },
+        {
+          "date": "2025-12-29",
+          "gmv": 195562391,
+          "inventory_turnover": 0.6374,
+          "churn_rate": 0.4288,
+          "dau": 2709,
+          "conversion_rate": 24.6344,
+          "refund_rate": 1.398
+        },
+        {
+          "date": "2025-12-30",
+          "gmv": 186071502,
+          "inventory_turnover": 0.6134,
+          "churn_rate": 0.435,
+          "dau": 2865,
+          "conversion_rate": 25.8224,
+          "refund_rate": 1.3992
+        },
+        {
+          "date": "2025-12-31",
+          "gmv": 126348146,
+          "inventory_turnover": 0.2591,
+          "churn_rate": 0.5494,
+          "dau": 2855,
+          "conversion_rate": 21.5145,
+          "refund_rate": 5.0959
+        }
+      ],
+      "events": [
+        {
+          "id": "CT-FOOD-20251203",
+          "date": "2025-12-03",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FOOD-20251210",
+          "date": "2025-12-10",
+          "label": "결제장애",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FOOD-20251217",
+          "date": "2025-12-17",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FOOD-20251224",
+          "date": "2025-12-24",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-FOOD-20251231",
+          "date": "2025-12-31",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        }
+      ],
+      "report": "2025-12-31 물류지연 당일 환불률 지표가 직전 14일 중앙값 1.3176% 대비 5.0959%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-FOOD-20251231]\n2025-12-24 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 2,760.5명 대비 4,820명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-FOOD-20251224]\n2025-12-17 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 0.4596% 대비 0.8596%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-FOOD-20251217]\n2025-12-10 결제장애 당일 환불률 지표가 직전 14일 중앙값 1.317% 대비 4.0889%까지 상승했습니다. 결제사별 승인 실패율과 재시도 성공 건수를 확인하세요. [CT-FOOD-20251210]\n2025-12-03 물류지연 당일 환불률 지표가 직전 14일 중앙값 1.3295% 대비 4.9335%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-FOOD-20251203]",
+      "synthetic": true,
+      "anomalies": [
+        {
+          "date": "2025-12-03",
+          "metric": "gmv",
+          "baseline": 188488244.0,
+          "value": 122029500,
+          "z": -5.74,
+          "event_id": "CT-FOOD-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "inventory_turnover",
+          "baseline": 0.6542,
+          "value": 0.2503,
+          "z": -10.42,
+          "event_id": "CT-FOOD-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "refund_rate",
+          "baseline": 1.3295,
+          "value": 4.9335,
+          "z": 39.88,
+          "event_id": "CT-FOOD-20251203"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "gmv",
+          "baseline": 187106264.0,
+          "value": 57690831,
+          "z": -11.88,
+          "event_id": "CT-FOOD-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "inventory_turnover",
+          "baseline": 0.6498,
+          "value": 0.3273,
+          "z": -7.71,
+          "event_id": "CT-FOOD-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "churn_rate",
+          "baseline": 0.4484,
+          "value": 0.8104,
+          "z": 10.73,
+          "event_id": "CT-FOOD-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "conversion_rate",
+          "baseline": 23.7646,
+          "value": 6.8889,
+          "z": -9.94,
+          "event_id": "CT-FOOD-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "refund_rate",
+          "baseline": 1.317,
+          "value": 4.0889,
+          "z": 32.94,
+          "event_id": "CT-FOOD-20251210"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "gmv",
+          "baseline": 185051954.0,
+          "value": 112451912,
+          "z": -5.42,
+          "event_id": "CT-FOOD-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "inventory_turnover",
+          "baseline": 0.6398,
+          "value": 0.4447,
+          "z": -4.47,
+          "event_id": "CT-FOOD-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "churn_rate",
+          "baseline": 0.4596,
+          "value": 0.8596,
+          "z": 10.18,
+          "event_id": "CT-FOOD-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "conversion_rate",
+          "baseline": 23.4552,
+          "value": 14.3524,
+          "z": -5.83,
+          "event_id": "CT-FOOD-20251217"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "gmv",
+          "baseline": 185051954.0,
+          "value": 311674013,
+          "z": 9.57,
+          "event_id": "CT-FOOD-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "inventory_turnover",
+          "baseline": 0.6398,
+          "value": 0.9025,
+          "z": 5.63,
+          "event_id": "CT-FOOD-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "dau",
+          "baseline": 2760.5,
+          "value": 4820,
+          "z": 12.13,
+          "event_id": "CT-FOOD-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "conversion_rate",
+          "baseline": 23.4552,
+          "value": 35.3221,
+          "z": 7.24,
+          "event_id": "CT-FOOD-20251224"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "gmv",
+          "baseline": 187533834.5,
+          "value": 126348146,
+          "z": -5.62,
+          "event_id": "CT-FOOD-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "inventory_turnover",
+          "baseline": 0.6446,
+          "value": 0.2591,
+          "z": -9.72,
+          "event_id": "CT-FOOD-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "refund_rate",
+          "baseline": 1.3176,
+          "value": 5.0959,
+          "z": 33.03,
+          "event_id": "CT-FOOD-20251231"
+        }
+      ]
+    },
+    "beauty": {
+      "domain": "beauty",
+      "name": "D2C 뷰티 브랜드",
+      "cutoff_date": "2025-12-31",
+      "series": [
+        {
+          "date": "2025-12-02",
+          "gmv": 47048348,
+          "inventory_turnover": 0.1213,
+          "churn_rate": 1.1294,
+          "dau": 15763,
+          "conversion_rate": 5.0415,
+          "refund_rate": 2.7318
+        },
+        {
+          "date": "2025-12-03",
+          "gmv": 28540131,
+          "inventory_turnover": 0.0884,
+          "churn_rate": 2.2449,
+          "dau": 12657,
+          "conversion_rate": 2.8148,
+          "refund_rate": 2.7264
+        },
+        {
+          "date": "2025-12-04",
+          "gmv": 44321166,
+          "inventory_turnover": 0.1265,
+          "churn_rate": 1.238,
+          "dau": 16507,
+          "conversion_rate": 4.8025,
+          "refund_rate": 2.4431
+        },
+        {
+          "date": "2025-12-05",
+          "gmv": 46297703,
+          "inventory_turnover": 0.1332,
+          "churn_rate": 1.2528,
+          "dau": 15872,
+          "conversion_rate": 4.5246,
+          "refund_rate": 2.3796
+        },
+        {
+          "date": "2025-12-06",
+          "gmv": 48967997,
+          "inventory_turnover": 0.1359,
+          "churn_rate": 1.2132,
+          "dau": 14989,
+          "conversion_rate": 4.3953,
+          "refund_rate": 2.4502
+        },
+        {
+          "date": "2025-12-07",
+          "gmv": 50333660,
+          "inventory_turnover": 0.1326,
+          "churn_rate": 1.1492,
+          "dau": 14527,
+          "conversion_rate": 4.5132,
+          "refund_rate": 2.6024
+        },
+        {
+          "date": "2025-12-08",
+          "gmv": 49456644,
+          "inventory_turnover": 0.126,
+          "churn_rate": 1.1113,
+          "dau": 14864,
+          "conversion_rate": 4.7985,
+          "refund_rate": 2.7265
+        },
+        {
+          "date": "2025-12-09",
+          "gmv": 47153383,
+          "inventory_turnover": 0.1215,
+          "churn_rate": 1.132,
+          "dau": 15797,
+          "conversion_rate": 5.052,
+          "refund_rate": 2.7375
+        },
+        {
+          "date": "2025-12-10",
+          "gmv": 32204808,
+          "inventory_turnover": 0.0517,
+          "churn_rate": 1.4408,
+          "dau": 15856,
+          "conversion_rate": 4.2354,
+          "refund_rate": 10.0245
+        },
+        {
+          "date": "2025-12-11",
+          "gmv": 45642473,
+          "inventory_turnover": 0.1301,
+          "churn_rate": 1.271,
+          "dau": 16942,
+          "conversion_rate": 4.9346,
+          "refund_rate": 2.5147
+        },
+        {
+          "date": "2025-12-12",
+          "gmv": 47996544,
+          "inventory_turnover": 0.1378,
+          "churn_rate": 1.2953,
+          "dau": 16431,
+          "conversion_rate": 4.6945,
+          "refund_rate": 2.4716
+        },
+        {
+          "date": "2025-12-13",
+          "gmv": 50814413,
+          "inventory_turnover": 0.1409,
+          "churn_rate": 1.2593,
+          "dau": 15597,
+          "conversion_rate": 4.58,
+          "refund_rate": 2.5502
+        },
+        {
+          "date": "2025-12-14",
+          "gmv": 52077726,
+          "inventory_turnover": 0.1373,
+          "churn_rate": 1.1928,
+          "dau": 15102,
+          "conversion_rate": 4.6876,
+          "refund_rate": 2.6969
+        },
+        {
+          "date": "2025-12-15",
+          "gmv": 50862308,
+          "inventory_turnover": 0.1298,
+          "churn_rate": 1.1465,
+          "dau": 15327,
+          "conversion_rate": 4.9391,
+          "refund_rate": 2.8027
+        },
+        {
+          "date": "2025-12-16",
+          "gmv": 48030416,
+          "inventory_turnover": 0.1239,
+          "churn_rate": 1.1539,
+          "dau": 16086,
+          "conversion_rate": 5.1397,
+          "refund_rate": 2.785
+        },
+        {
+          "date": "2025-12-17",
+          "gmv": 29176712,
+          "inventory_turnover": 0.0903,
+          "churn_rate": 2.2921,
+          "dau": 12910,
+          "conversion_rate": 2.8705,
+          "refund_rate": 2.783
+        },
+        {
+          "date": "2025-12-18",
+          "gmv": 45193817,
+          "inventory_turnover": 0.1289,
+          "churn_rate": 1.2598,
+          "dau": 16794,
+          "conversion_rate": 4.8897,
+          "refund_rate": 2.4904
+        },
+        {
+          "date": "2025-12-19",
+          "gmv": 46930214,
+          "inventory_turnover": 0.1349,
+          "churn_rate": 1.2687,
+          "dau": 16080,
+          "conversion_rate": 4.5879,
+          "refund_rate": 2.4139
+        },
+        {
+          "date": "2025-12-20",
+          "gmv": 49274706,
+          "inventory_turnover": 0.1367,
+          "churn_rate": 1.2209,
+          "dau": 15090,
+          "conversion_rate": 4.426,
+          "refund_rate": 2.4668
+        },
+        {
+          "date": "2025-12-21",
+          "gmv": 50273011,
+          "inventory_turnover": 0.1324,
+          "churn_rate": 1.1477,
+          "dau": 14507,
+          "conversion_rate": 4.5071,
+          "refund_rate": 2.5991
+        },
+        {
+          "date": "2025-12-22",
+          "gmv": 49036843,
+          "inventory_turnover": 0.1249,
+          "churn_rate": 1.1008,
+          "dau": 14726,
+          "conversion_rate": 4.7565,
+          "refund_rate": 2.7038
+        },
+        {
+          "date": "2025-12-23",
+          "gmv": 46431293,
+          "inventory_turnover": 0.1196,
+          "churn_rate": 1.114,
+          "dau": 15560,
+          "conversion_rate": 4.9798,
+          "refund_rate": 2.6984
+        },
+        {
+          "date": "2025-12-24",
+          "gmv": 80866771,
+          "inventory_turnover": 0.1833,
+          "churn_rate": 1.1304,
+          "dau": 27199,
+          "conversion_rate": 7.0644,
+          "refund_rate": 2.8984
+        },
+        {
+          "date": "2025-12-25",
+          "gmv": 44636814,
+          "inventory_turnover": 0.1274,
+          "churn_rate": 1.2459,
+          "dau": 16611,
+          "conversion_rate": 4.834,
+          "refund_rate": 2.4602
+        },
+        {
+          "date": "2025-12-26",
+          "gmv": 47047905,
+          "inventory_turnover": 0.1353,
+          "churn_rate": 1.2716,
+          "dau": 16119,
+          "conversion_rate": 4.5996,
+          "refund_rate": 2.4202
+        },
+        {
+          "date": "2025-12-27",
+          "gmv": 50051134,
+          "inventory_turnover": 0.1388,
+          "churn_rate": 1.2403,
+          "dau": 15345,
+          "conversion_rate": 4.5036,
+          "refund_rate": 2.5088
+        },
+        {
+          "date": "2025-12-28",
+          "gmv": 51603068,
+          "inventory_turnover": 0.136,
+          "churn_rate": 1.1809,
+          "dau": 14945,
+          "conversion_rate": 4.6401,
+          "refund_rate": 2.6711
+        },
+        {
+          "date": "2025-12-29",
+          "gmv": 50740512,
+          "inventory_turnover": 0.1295,
+          "churn_rate": 1.1434,
+          "dau": 15287,
+          "conversion_rate": 4.9269,
+          "refund_rate": 2.7961
+        },
+        {
+          "date": "2025-12-30",
+          "gmv": 48278011,
+          "inventory_turnover": 0.1246,
+          "churn_rate": 1.1601,
+          "dau": 16168,
+          "conversion_rate": 5.1645,
+          "refund_rate": 2.7985
+        },
+        {
+          "date": "2025-12-31",
+          "gmv": 29550172,
+          "inventory_turnover": 0.0915,
+          "churn_rate": 2.3199,
+          "dau": 13058,
+          "conversion_rate": 2.9032,
+          "refund_rate": 2.8162
+        }
+      ],
+      "events": [
+        {
+          "id": "CT-BEAUTY-20251203",
+          "date": "2025-12-03",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-BEAUTY-20251210",
+          "date": "2025-12-10",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-BEAUTY-20251217",
+          "date": "2025-12-17",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-BEAUTY-20251224",
+          "date": "2025-12-24",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-BEAUTY-20251231",
+          "date": "2025-12-31",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        }
+      ],
+      "report": "2025-12-31 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 1.2009% 대비 2.3199%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-BEAUTY-20251231]\n2025-12-24 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 15,578.5명 대비 27,199명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-BEAUTY-20251224]\n2025-12-17 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 1.2256% 대비 2.2921%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-BEAUTY-20251217]\n2025-12-10 물류지연 당일 환불률 지표가 직전 14일 중앙값 2.634% 대비 10.0245%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-BEAUTY-20251210]\n2025-12-03 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 1.2047% 대비 2.2449%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-BEAUTY-20251203]",
+      "synthetic": true,
+      "anomalies": [
+        {
+          "date": "2025-12-03",
+          "metric": "gmv",
+          "baseline": 48905057.5,
+          "value": 28540131,
+          "z": -6.78,
+          "event_id": "CT-BEAUTY-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "inventory_turnover",
+          "baseline": 0.1328,
+          "value": 0.0884,
+          "z": -5.6,
+          "event_id": "CT-BEAUTY-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "churn_rate",
+          "baseline": 1.2047,
+          "value": 2.2449,
+          "z": 13.06,
+          "event_id": "CT-BEAUTY-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "conversion_rate",
+          "baseline": 4.7576,
+          "value": 2.8148,
+          "z": -6.66,
+          "event_id": "CT-BEAUTY-20251203"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "gmv",
+          "baseline": 48546490.0,
+          "value": 32204808,
+          "z": -5.78,
+          "event_id": "CT-BEAUTY-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "inventory_turnover",
+          "baseline": 0.132,
+          "value": 0.0517,
+          "z": -9.42,
+          "event_id": "CT-BEAUTY-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "refund_rate",
+          "baseline": 2.634,
+          "value": 10.0245,
+          "z": 49.5,
+          "event_id": "CT-BEAUTY-20251210"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "gmv",
+          "baseline": 48013480.0,
+          "value": 29176712,
+          "z": -5.42,
+          "event_id": "CT-BEAUTY-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "inventory_turnover",
+          "baseline": 0.13,
+          "value": 0.0903,
+          "z": -4.46,
+          "event_id": "CT-BEAUTY-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "churn_rate",
+          "baseline": 1.2256,
+          "value": 2.2921,
+          "z": 10.17,
+          "event_id": "CT-BEAUTY-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "conversion_rate",
+          "baseline": 4.691,
+          "value": 2.8705,
+          "z": -5.83,
+          "event_id": "CT-BEAUTY-20251217"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "gmv",
+          "baseline": 48013480.0,
+          "value": 80866771,
+          "z": 9.57,
+          "event_id": "CT-BEAUTY-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "inventory_turnover",
+          "baseline": 0.13,
+          "value": 0.1833,
+          "z": 5.62,
+          "event_id": "CT-BEAUTY-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "dau",
+          "baseline": 15578.5,
+          "value": 27199,
+          "z": 14.92,
+          "event_id": "CT-BEAUTY-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "conversion_rate",
+          "baseline": 4.691,
+          "value": 7.0644,
+          "z": 7.24,
+          "event_id": "CT-BEAUTY-20251224"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "gmv",
+          "baseline": 48657427.0,
+          "value": 29550172,
+          "z": -6.76,
+          "event_id": "CT-BEAUTY-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "inventory_turnover",
+          "baseline": 0.131,
+          "value": 0.0915,
+          "z": -4.93,
+          "event_id": "CT-BEAUTY-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "churn_rate",
+          "baseline": 1.2009,
+          "value": 2.3199,
+          "z": 12.97,
+          "event_id": "CT-BEAUTY-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "conversion_rate",
+          "baseline": 4.6983,
+          "value": 2.9032,
+          "z": -6.27,
+          "event_id": "CT-BEAUTY-20251231"
+        }
+      ]
+    },
+    "saas": {
+      "domain": "saas",
+      "name": "구독형 SaaS",
+      "cutoff_date": "2025-12-31",
+      "series": [
+        {
+          "date": "2025-12-02",
+          "gmv": 30385392,
+          "inventory_turnover": null,
+          "churn_rate": 0.2635,
+          "dau": 47987,
+          "conversion_rate": 2.2057,
+          "refund_rate": 0.7355
+        },
+        {
+          "date": "2025-12-03",
+          "gmv": 9504087,
+          "inventory_turnover": null,
+          "churn_rate": 0.4962,
+          "dau": 49042,
+          "conversion_rate": 0.5937,
+          "refund_rate": 2.1671
+        },
+        {
+          "date": "2025-12-04",
+          "gmv": 28624086,
+          "inventory_turnover": null,
+          "churn_rate": 0.2889,
+          "dau": 50252,
+          "conversion_rate": 2.1011,
+          "refund_rate": 0.6578
+        },
+        {
+          "date": "2025-12-05",
+          "gmv": 29900600,
+          "inventory_turnover": null,
+          "churn_rate": 0.2923,
+          "dau": 48318,
+          "conversion_rate": 1.9795,
+          "refund_rate": 0.6407
+        },
+        {
+          "date": "2025-12-06",
+          "gmv": 31625165,
+          "inventory_turnover": null,
+          "churn_rate": 0.2831,
+          "dau": 45631,
+          "conversion_rate": 1.9229,
+          "refund_rate": 0.6597
+        },
+        {
+          "date": "2025-12-07",
+          "gmv": 32507156,
+          "inventory_turnover": null,
+          "churn_rate": 0.2681,
+          "dau": 44226,
+          "conversion_rate": 1.9745,
+          "refund_rate": 0.7006
+        },
+        {
+          "date": "2025-12-08",
+          "gmv": 31940749,
+          "inventory_turnover": null,
+          "churn_rate": 0.2593,
+          "dau": 45252,
+          "conversion_rate": 2.0993,
+          "refund_rate": 0.7341
+        },
+        {
+          "date": "2025-12-09",
+          "gmv": 30453226,
+          "inventory_turnover": null,
+          "churn_rate": 0.2641,
+          "dau": 48092,
+          "conversion_rate": 2.2102,
+          "refund_rate": 0.737
+        },
+        {
+          "date": "2025-12-10",
+          "gmv": 20798938,
+          "inventory_turnover": null,
+          "churn_rate": 0.3362,
+          "dau": 48269,
+          "conversion_rate": 1.853,
+          "refund_rate": 2.6989
+        },
+        {
+          "date": "2025-12-11",
+          "gmv": 29477431,
+          "inventory_turnover": null,
+          "churn_rate": 0.2966,
+          "dau": 51576,
+          "conversion_rate": 2.1589,
+          "refund_rate": 0.677
+        },
+        {
+          "date": "2025-12-12",
+          "gmv": 30997768,
+          "inventory_turnover": null,
+          "churn_rate": 0.3022,
+          "dau": 50021,
+          "conversion_rate": 2.0538,
+          "refund_rate": 0.6654
+        },
+        {
+          "date": "2025-12-13",
+          "gmv": 32817642,
+          "inventory_turnover": null,
+          "churn_rate": 0.2938,
+          "dau": 47481,
+          "conversion_rate": 2.0037,
+          "refund_rate": 0.6866
+        },
+        {
+          "date": "2025-12-14",
+          "gmv": 33633532,
+          "inventory_turnover": null,
+          "churn_rate": 0.2783,
+          "dau": 45974,
+          "conversion_rate": 2.0508,
+          "refund_rate": 0.7261
+        },
+        {
+          "date": "2025-12-15",
+          "gmv": 32848574,
+          "inventory_turnover": null,
+          "churn_rate": 0.2675,
+          "dau": 46660,
+          "conversion_rate": 2.1608,
+          "refund_rate": 0.7546
+        },
+        {
+          "date": "2025-12-16",
+          "gmv": 31019644,
+          "inventory_turnover": null,
+          "churn_rate": 0.2693,
+          "dau": 48971,
+          "conversion_rate": 2.2486,
+          "refund_rate": 0.7498
+        },
+        {
+          "date": "2025-12-17",
+          "gmv": 18843293,
+          "inventory_turnover": null,
+          "churn_rate": 0.5348,
+          "dau": 39301,
+          "conversion_rate": 1.2558,
+          "refund_rate": 0.7493
+        },
+        {
+          "date": "2025-12-18",
+          "gmv": 29187673,
+          "inventory_turnover": null,
+          "churn_rate": 0.294,
+          "dau": 51126,
+          "conversion_rate": 2.1393,
+          "refund_rate": 0.6705
+        },
+        {
+          "date": "2025-12-19",
+          "gmv": 30309097,
+          "inventory_turnover": null,
+          "churn_rate": 0.296,
+          "dau": 48952,
+          "conversion_rate": 2.0072,
+          "refund_rate": 0.6499
+        },
+        {
+          "date": "2025-12-20",
+          "gmv": 31823247,
+          "inventory_turnover": null,
+          "churn_rate": 0.2849,
+          "dau": 45938,
+          "conversion_rate": 1.9364,
+          "refund_rate": 0.6641
+        },
+        {
+          "date": "2025-12-21",
+          "gmv": 32467986,
+          "inventory_turnover": null,
+          "churn_rate": 0.2678,
+          "dau": 44165,
+          "conversion_rate": 1.9719,
+          "refund_rate": 0.6998
+        },
+        {
+          "date": "2025-12-22",
+          "gmv": 31669628,
+          "inventory_turnover": null,
+          "churn_rate": 0.2569,
+          "dau": 44831,
+          "conversion_rate": 2.081,
+          "refund_rate": 0.7279
+        },
+        {
+          "date": "2025-12-23",
+          "gmv": 29986876,
+          "inventory_turnover": null,
+          "churn_rate": 0.2599,
+          "dau": 47369,
+          "conversion_rate": 2.1787,
+          "refund_rate": 0.7265
+        },
+        {
+          "date": "2025-12-24",
+          "gmv": 52226456,
+          "inventory_turnover": null,
+          "churn_rate": 0.2638,
+          "dau": 82803,
+          "conversion_rate": 3.0907,
+          "refund_rate": 0.7803
+        },
+        {
+          "date": "2025-12-25",
+          "gmv": 28827942,
+          "inventory_turnover": null,
+          "churn_rate": 0.2907,
+          "dau": 50568,
+          "conversion_rate": 2.1149,
+          "refund_rate": 0.6624
+        },
+        {
+          "date": "2025-12-26",
+          "gmv": 30385105,
+          "inventory_turnover": null,
+          "churn_rate": 0.2967,
+          "dau": 49070,
+          "conversion_rate": 2.0123,
+          "refund_rate": 0.6516
+        },
+        {
+          "date": "2025-12-27",
+          "gmv": 32324691,
+          "inventory_turnover": null,
+          "churn_rate": 0.2894,
+          "dau": 46716,
+          "conversion_rate": 1.9703,
+          "refund_rate": 0.6755
+        },
+        {
+          "date": "2025-12-28",
+          "gmv": 33326981,
+          "inventory_turnover": null,
+          "churn_rate": 0.2756,
+          "dau": 45498,
+          "conversion_rate": 2.0301,
+          "refund_rate": 0.7192
+        },
+        {
+          "date": "2025-12-29",
+          "gmv": 32769914,
+          "inventory_turnover": null,
+          "churn_rate": 0.2668,
+          "dau": 46539,
+          "conversion_rate": 2.1555,
+          "refund_rate": 0.7528
+        },
+        {
+          "date": "2025-12-30",
+          "gmv": 31179549,
+          "inventory_turnover": null,
+          "churn_rate": 0.2707,
+          "dau": 49220,
+          "conversion_rate": 2.2595,
+          "refund_rate": 0.7534
+        },
+        {
+          "date": "2025-12-31",
+          "gmv": 9840438,
+          "inventory_turnover": null,
+          "churn_rate": 0.5128,
+          "dau": 50592,
+          "conversion_rate": 0.6124,
+          "refund_rate": 2.2385
+        }
+      ],
+      "events": [
+        {
+          "id": "CT-SAAS-20251203",
+          "date": "2025-12-03",
+          "label": "결제장애",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-SAAS-20251210",
+          "date": "2025-12-10",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-SAAS-20251217",
+          "date": "2025-12-17",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-SAAS-20251224",
+          "date": "2025-12-24",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-SAAS-20251231",
+          "date": "2025-12-31",
+          "label": "결제장애",
+          "type": "OperationalEvent"
+        }
+      ],
+      "report": "2025-12-31 결제장애 당일 환불률 지표가 직전 14일 중앙값 0.7095% 대비 2.2385%까지 상승했습니다. 결제사별 승인 실패율과 재시도 성공 건수를 확인하세요. [CT-SAAS-20251231]\n2025-12-24 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 47,425.0명 대비 82,803명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-SAAS-20251224]\n2025-12-17 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 0.286% 대비 0.5348%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-SAAS-20251217]\n2025-12-10 물류지연 당일 환불률 지표가 직전 14일 중앙값 0.7091% 대비 2.6989%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-SAAS-20251210]\n2025-12-03 결제장애 당일 환불률 지표가 직전 14일 중앙값 0.7158% 대비 2.1671%까지 상승했습니다. 결제사별 승인 실패율과 재시도 성공 건수를 확인하세요. [CT-SAAS-20251203]",
+      "synthetic": true,
+      "anomalies": [
+        {
+          "date": "2025-12-03",
+          "metric": "gmv",
+          "baseline": 31584516.5,
+          "value": 9504087,
+          "z": -11.39,
+          "event_id": "CT-SAAS-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "churn_rate",
+          "baseline": 0.2812,
+          "value": 0.4962,
+          "z": 11.6,
+          "event_id": "CT-SAAS-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "conversion_rate",
+          "baseline": 2.0815,
+          "value": 0.5937,
+          "z": -11.66,
+          "event_id": "CT-SAAS-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "refund_rate",
+          "baseline": 0.7158,
+          "value": 2.1671,
+          "z": 29.84,
+          "event_id": "CT-SAAS-20251203"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "gmv",
+          "baseline": 31352941.5,
+          "value": 20798938,
+          "z": -5.78,
+          "event_id": "CT-SAAS-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "refund_rate",
+          "baseline": 0.7091,
+          "value": 2.6989,
+          "z": 43.86,
+          "event_id": "CT-SAAS-20251210"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "gmv",
+          "baseline": 31008706.0,
+          "value": 18843293,
+          "z": -5.42,
+          "event_id": "CT-SAAS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "churn_rate",
+          "baseline": 0.286,
+          "value": 0.5348,
+          "z": 10.2,
+          "event_id": "CT-SAAS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "dau",
+          "baseline": 48180.5,
+          "value": 39301,
+          "z": -3.56,
+          "event_id": "CT-SAAS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "conversion_rate",
+          "baseline": 2.0523,
+          "value": 1.2558,
+          "z": -5.83,
+          "event_id": "CT-SAAS-20251217"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "gmv",
+          "baseline": 31008706.0,
+          "value": 52226456,
+          "z": 9.57,
+          "event_id": "CT-SAAS-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "dau",
+          "baseline": 47425.0,
+          "value": 82803,
+          "z": 14.92,
+          "event_id": "CT-SAAS-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "conversion_rate",
+          "baseline": 2.0523,
+          "value": 3.0907,
+          "z": 7.24,
+          "event_id": "CT-SAAS-20251224"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "gmv",
+          "baseline": 31424588.5,
+          "value": 9840438,
+          "z": -11.83,
+          "event_id": "CT-SAAS-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "churn_rate",
+          "baseline": 0.2802,
+          "value": 0.5128,
+          "z": 11.53,
+          "event_id": "CT-SAAS-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "conversion_rate",
+          "baseline": 2.0556,
+          "value": 0.6124,
+          "z": -11.52,
+          "event_id": "CT-SAAS-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "refund_rate",
+          "baseline": 0.7095,
+          "value": 2.2385,
+          "z": 24.82,
+          "event_id": "CT-SAAS-20251231"
+        }
+      ]
+    },
+    "logistics": {
+      "domain": "logistics",
+      "name": "프랜차이즈 물류센터",
+      "cutoff_date": "2025-12-31",
+      "series": [
+        {
+          "date": "2025-12-02",
+          "gmv": 264646959,
+          "inventory_turnover": 0.4291,
+          "churn_rate": 0.2353,
+          "dau": 1536,
+          "conversion_rate": 39.9118,
+          "refund_rate": 0.9456
+        },
+        {
+          "date": "2025-12-03",
+          "gmv": 178097108,
+          "inventory_turnover": 0.1799,
+          "churn_rate": 0.2954,
+          "dau": 1522,
+          "conversion_rate": 33.0276,
+          "refund_rate": 3.4155
+        },
+        {
+          "date": "2025-12-04",
+          "gmv": 249306560,
+          "inventory_turnover": 0.4477,
+          "churn_rate": 0.2579,
+          "dau": 1609,
+          "conversion_rate": 38.0197,
+          "refund_rate": 0.8457
+        },
+        {
+          "date": "2025-12-05",
+          "gmv": 260424581,
+          "inventory_turnover": 0.4714,
+          "churn_rate": 0.261,
+          "dau": 1547,
+          "conversion_rate": 35.8199,
+          "refund_rate": 0.8237
+        },
+        {
+          "date": "2025-12-06",
+          "gmv": 275444982,
+          "inventory_turnover": 0.4809,
+          "churn_rate": 0.2527,
+          "dau": 1461,
+          "conversion_rate": 34.7962,
+          "refund_rate": 0.8481
+        },
+        {
+          "date": "2025-12-07",
+          "gmv": 283126840,
+          "inventory_turnover": 0.4691,
+          "churn_rate": 0.2394,
+          "dau": 1416,
+          "conversion_rate": 35.7293,
+          "refund_rate": 0.9008
+        },
+        {
+          "date": "2025-12-08",
+          "gmv": 278193623,
+          "inventory_turnover": 0.4458,
+          "churn_rate": 0.2315,
+          "dau": 1449,
+          "conversion_rate": 37.988,
+          "refund_rate": 0.9438
+        },
+        {
+          "date": "2025-12-09",
+          "gmv": 265237778,
+          "inventory_turnover": 0.4301,
+          "churn_rate": 0.2358,
+          "dau": 1540,
+          "conversion_rate": 39.995,
+          "refund_rate": 0.9476
+        },
+        {
+          "date": "2025-12-10",
+          "gmv": 84197429,
+          "inventory_turnover": 0.2352,
+          "churn_rate": 0.4502,
+          "dau": 1594,
+          "conversion_rate": 10.9074,
+          "refund_rate": 2.8308
+        },
+        {
+          "date": "2025-12-11",
+          "gmv": 256738913,
+          "inventory_turnover": 0.4604,
+          "churn_rate": 0.2648,
+          "dau": 1651,
+          "conversion_rate": 39.0657,
+          "refund_rate": 0.8705
+        },
+        {
+          "date": "2025-12-12",
+          "gmv": 269980559,
+          "inventory_turnover": 0.4877,
+          "churn_rate": 0.2699,
+          "dau": 1601,
+          "conversion_rate": 37.1648,
+          "refund_rate": 0.8556
+        },
+        {
+          "date": "2025-12-13",
+          "gmv": 285831074,
+          "inventory_turnover": 0.4986,
+          "churn_rate": 0.2624,
+          "dau": 1520,
+          "conversion_rate": 36.2579,
+          "refund_rate": 0.8828
+        },
+        {
+          "date": "2025-12-14",
+          "gmv": 292937210,
+          "inventory_turnover": 0.4858,
+          "churn_rate": 0.2485,
+          "dau": 1472,
+          "conversion_rate": 37.11,
+          "refund_rate": 0.9335
+        },
+        {
+          "date": "2025-12-15",
+          "gmv": 286100482,
+          "inventory_turnover": 0.4593,
+          "churn_rate": 0.2389,
+          "dau": 1494,
+          "conversion_rate": 39.1008,
+          "refund_rate": 0.9701
+        },
+        {
+          "date": "2025-12-16",
+          "gmv": 270171091,
+          "inventory_turnover": 0.4385,
+          "churn_rate": 0.2404,
+          "dau": 1568,
+          "conversion_rate": 40.6894,
+          "refund_rate": 0.9641
+        },
+        {
+          "date": "2025-12-17",
+          "gmv": 164119006,
+          "inventory_turnover": 0.3196,
+          "churn_rate": 0.4775,
+          "dau": 1258,
+          "conversion_rate": 22.7246,
+          "refund_rate": 0.9633
+        },
+        {
+          "date": "2025-12-18",
+          "gmv": 254215221,
+          "inventory_turnover": 0.4561,
+          "churn_rate": 0.2625,
+          "dau": 1637,
+          "conversion_rate": 38.7105,
+          "refund_rate": 0.8621
+        },
+        {
+          "date": "2025-12-19",
+          "gmv": 263982456,
+          "inventory_turnover": 0.4775,
+          "churn_rate": 0.2643,
+          "dau": 1567,
+          "conversion_rate": 36.3206,
+          "refund_rate": 0.8356
+        },
+        {
+          "date": "2025-12-20",
+          "gmv": 277170219,
+          "inventory_turnover": 0.4838,
+          "churn_rate": 0.2543,
+          "dau": 1471,
+          "conversion_rate": 35.039,
+          "refund_rate": 0.8539
+        },
+        {
+          "date": "2025-12-21",
+          "gmv": 282785685,
+          "inventory_turnover": 0.4685,
+          "churn_rate": 0.2391,
+          "dau": 1414,
+          "conversion_rate": 35.6813,
+          "refund_rate": 0.8997
+        },
+        {
+          "date": "2025-12-22",
+          "gmv": 275832244,
+          "inventory_turnover": 0.4418,
+          "churn_rate": 0.2293,
+          "dau": 1435,
+          "conversion_rate": 37.6557,
+          "refund_rate": 0.9359
+        },
+        {
+          "date": "2025-12-23",
+          "gmv": 261176021,
+          "inventory_turnover": 0.4232,
+          "churn_rate": 0.2321,
+          "dau": 1517,
+          "conversion_rate": 39.4234,
+          "refund_rate": 0.9341
+        },
+        {
+          "date": "2025-12-24",
+          "gmv": 454875586,
+          "inventory_turnover": 0.6487,
+          "churn_rate": 0.2355,
+          "dau": 2651,
+          "conversion_rate": 55.9266,
+          "refund_rate": 1.0033
+        },
+        {
+          "date": "2025-12-25",
+          "gmv": 251082078,
+          "inventory_turnover": 0.4508,
+          "churn_rate": 0.2596,
+          "dau": 1619,
+          "conversion_rate": 38.2694,
+          "refund_rate": 0.8516
+        },
+        {
+          "date": "2025-12-26",
+          "gmv": 264644466,
+          "inventory_turnover": 0.4786,
+          "churn_rate": 0.2649,
+          "dau": 1571,
+          "conversion_rate": 36.4137,
+          "refund_rate": 0.8378
+        },
+        {
+          "date": "2025-12-27",
+          "gmv": 281537628,
+          "inventory_turnover": 0.4912,
+          "churn_rate": 0.2584,
+          "dau": 1496,
+          "conversion_rate": 35.6536,
+          "refund_rate": 0.8684
+        },
+        {
+          "date": "2025-12-28",
+          "gmv": 290267257,
+          "inventory_turnover": 0.4812,
+          "churn_rate": 0.246,
+          "dau": 1457,
+          "conversion_rate": 36.7343,
+          "refund_rate": 0.9246
+        },
+        {
+          "date": "2025-12-29",
+          "gmv": 285415382,
+          "inventory_turnover": 0.4581,
+          "churn_rate": 0.2382,
+          "dau": 1490,
+          "conversion_rate": 39.0045,
+          "refund_rate": 0.9679
+        },
+        {
+          "date": "2025-12-30",
+          "gmv": 271563814,
+          "inventory_turnover": 0.4408,
+          "churn_rate": 0.2417,
+          "dau": 1576,
+          "conversion_rate": 40.8855,
+          "refund_rate": 0.9687
+        },
+        {
+          "date": "2025-12-31",
+          "gmv": 184399997,
+          "inventory_turnover": 0.1862,
+          "churn_rate": 0.3052,
+          "dau": 1570,
+          "conversion_rate": 34.0646,
+          "refund_rate": 3.5279
+        }
+      ],
+      "events": [
+        {
+          "id": "CT-LOGISTICS-20251203",
+          "date": "2025-12-03",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-LOGISTICS-20251210",
+          "date": "2025-12-10",
+          "label": "결제장애",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-LOGISTICS-20251217",
+          "date": "2025-12-17",
+          "label": "경쟁사 세일",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-LOGISTICS-20251224",
+          "date": "2025-12-24",
+          "label": "프로모션",
+          "type": "OperationalEvent"
+        },
+        {
+          "id": "CT-LOGISTICS-20251231",
+          "date": "2025-12-31",
+          "label": "물류지연",
+          "type": "OperationalEvent"
+        }
+      ],
+      "report": "2025-12-31 물류지연 당일 환불률 지표가 직전 14일 중앙값 0.9122% 대비 3.5279%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-LOGISTICS-20251231]\n2025-12-24 프로모션 당일 활성 사용자 지표가 직전 14일 중앙값 1,518.5명 대비 2,651명까지 상승했습니다. 행사 상품의 잔여 재고와 출고 여력을 대조하세요. [CT-LOGISTICS-20251224]\n2025-12-17 경쟁사 세일 당일 이탈률 지표가 직전 14일 중앙값 0.2553% 대비 0.4775%까지 상승했습니다. 유입 채널별 이탈률과 가격 변경 이력을 비교하세요. [CT-LOGISTICS-20251217]\n2025-12-10 결제장애 당일 환불률 지표가 직전 14일 중앙값 0.9118% 대비 2.8308%까지 상승했습니다. 결제사별 승인 실패율과 재시도 성공 건수를 확인하세요. [CT-LOGISTICS-20251210]\n2025-12-03 물류지연 당일 환불률 지표가 직전 14일 중앙값 0.9204% 대비 3.4155%까지 상승했습니다. 지연 출고 건과 환불 접수 건을 주문번호로 대조하세요. [CT-LOGISTICS-20251203]",
+      "synthetic": true,
+      "anomalies": [
+        {
+          "date": "2025-12-03",
+          "metric": "gmv",
+          "baseline": 275090950.0,
+          "value": 178097108,
+          "z": -5.74,
+          "event_id": "CT-LOGISTICS-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "inventory_turnover",
+          "baseline": 0.4702,
+          "value": 0.1799,
+          "z": -10.42,
+          "event_id": "CT-LOGISTICS-20251203"
+        },
+        {
+          "date": "2025-12-03",
+          "metric": "refund_rate",
+          "baseline": 0.9204,
+          "value": 3.4155,
+          "z": 39.88,
+          "event_id": "CT-LOGISTICS-20251203"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "gmv",
+          "baseline": 273074006.5,
+          "value": 84197429,
+          "z": -11.88,
+          "event_id": "CT-LOGISTICS-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "inventory_turnover",
+          "baseline": 0.4671,
+          "value": 0.2352,
+          "z": -7.7,
+          "event_id": "CT-LOGISTICS-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "churn_rate",
+          "baseline": 0.2491,
+          "value": 0.4502,
+          "z": 10.72,
+          "event_id": "CT-LOGISTICS-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "conversion_rate",
+          "baseline": 37.6273,
+          "value": 10.9074,
+          "z": -9.94,
+          "event_id": "CT-LOGISTICS-20251210"
+        },
+        {
+          "date": "2025-12-10",
+          "metric": "refund_rate",
+          "baseline": 0.9118,
+          "value": 2.8308,
+          "z": 32.94,
+          "event_id": "CT-LOGISTICS-20251210"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "gmv",
+          "baseline": 270075825.0,
+          "value": 164119006,
+          "z": -5.42,
+          "event_id": "CT-LOGISTICS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "inventory_turnover",
+          "baseline": 0.4598,
+          "value": 0.3196,
+          "z": -4.46,
+          "event_id": "CT-LOGISTICS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "churn_rate",
+          "baseline": 0.2553,
+          "value": 0.4775,
+          "z": 10.16,
+          "event_id": "CT-LOGISTICS-20251217"
+        },
+        {
+          "date": "2025-12-17",
+          "metric": "conversion_rate",
+          "baseline": 37.1374,
+          "value": 22.7246,
+          "z": -5.83,
+          "event_id": "CT-LOGISTICS-20251217"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "gmv",
+          "baseline": 270075825.0,
+          "value": 454875586,
+          "z": 9.57,
+          "event_id": "CT-LOGISTICS-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "inventory_turnover",
+          "baseline": 0.4598,
+          "value": 0.6487,
+          "z": 5.62,
+          "event_id": "CT-LOGISTICS-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "dau",
+          "baseline": 1518.5,
+          "value": 2651,
+          "z": 12.22,
+          "event_id": "CT-LOGISTICS-20251224"
+        },
+        {
+          "date": "2025-12-24",
+          "metric": "conversion_rate",
+          "baseline": 37.1374,
+          "value": 55.9266,
+          "z": 7.24,
+          "event_id": "CT-LOGISTICS-20251224"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "gmv",
+          "baseline": 273698029.0,
+          "value": 184399997,
+          "z": -5.62,
+          "event_id": "CT-LOGISTICS-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "inventory_turnover",
+          "baseline": 0.4633,
+          "value": 0.1862,
+          "z": -9.73,
+          "event_id": "CT-LOGISTICS-20251231"
+        },
+        {
+          "date": "2025-12-31",
+          "metric": "refund_rate",
+          "baseline": 0.9122,
+          "value": 3.5279,
+          "z": 33.01,
+          "event_id": "CT-LOGISTICS-20251231"
+        }
+      ]
+    }
+  },
+  "audit": {
+    "project": "TimeCore AI / MarketTime Agent (KAIT 2026 HPC RQT-26-050263)",
+    "corpus": {
+      "name": "MarketTime-FinText-TimeSeries Corpus v1.0",
+      "total_samples": 4438214,
+      "counts": {
+        "multires_timeseries": 2000000,
+        "event_windows": 1100000,
+        "event_graph_edges": 1217914,
+        "commercetime_ops": 100000,
+        "markettime_sft_train.jsonl": 16000,
+        "markettime_sft_val.jsonl": 2000,
+        "markettime_sft_test.jsonl": 2000,
+        "markettime_eval_bench.jsonl": 300
+      },
+      "issuer_events": 304877,
+      "temporal_leakage": 0
+    },
+    "gpu": {
+      "allocation": "NVIDIA H200 x 4 (572 GB HBM3e)",
+      "supplier_hours_aug_oct": 1192.6,
+      "cuda_graph_speedup": "1.95x (5.44s -> 2.79s, 2,976,752 rows/day)"
+    },
+    "repository": "https://github.com/kmw1wlog/markettime-agent",
+    "live_demo": "https://kmw1wlog.github.io/markettime-agent/",
+    "months": [
+      {
+        "month": "2026-08",
+        "hours": 349.7,
+        "util_pct": 52.04,
+        "milestone": "데이터 시간정렬·스토리지 및 기초 시계열 파이프라인"
+      },
+      {
+        "month": "2026-09",
+        "hours": 443.3,
+        "util_pct": 61.57,
+        "milestone": "다중 해상도 시계열 표현학습 및 문서 정렬·임베딩"
+      },
+      {
+        "month": "2026-10",
+        "hours": 399.6,
+        "util_pct": 53.71,
+        "milestone": "공시·호가 시점통제 검증 및 이벤트 그래프 설계"
+      },
+      {
+        "month": "2026-11",
+        "hours": 420.0,
+        "util_pct": 58.33,
+        "milestone": "4xH200 CUDA Graph 분봉 Transformer 및 AF5D 124항목 검증"
+      },
+      {
+        "month": "2026-12",
+        "hours": 310.0,
+        "util_pct": 75.98,
+        "milestone": "PatchTST/TFT/MarketTimeGAT/EXAONE-4.0-32B LoRA 본학습·MVP·3단계 공개"
+      }
+    ],
+    "sha256": {
+      "PatchTST (best.pt)": "888b896bb3246da40957304f400513a20c3c99482d197c0c7f945673a1e8f70a",
+      "TFT (best.pt)": "8a9893ac43a0755c6359dd8c07f4090d3f4d5820400bfd00a502a6020eb76865",
+      "MarketTime-Multiscale (best.pt)": "747e26ce661964f24c9a588b9e3b57d75cf5cdd061feae4fa070fd6b5dd99723",
+      "MarketTimeGAT (event_graph_best.pt)": "29b2a393ac2f7b6098e97acae95a2c757463fef099d725f1b7929ef6f15bae9f",
+      "Event-Window RAG Index": "fa21016571962b9e8fb2a58867481714e65e728a40f26440ba35fed1e2cf8b53",
+      "EXAONE-4.0-32B MarketTime-Fusion LoRA": "02c6e6d97c120a298eae6b818bc7e497bd02f12dfd9a0655ccfb8865e7c2dd4f"
+    },
+    "demo_samples_sha256": "4764c7b79bce8e6c1b429bae623b5972341ebd16d954acb9be2e28e3b6514cd3"
+  }
+}

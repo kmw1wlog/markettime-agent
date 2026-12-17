@@ -1,0 +1,44 @@
+{
+  "config": {
+    "model_path": "/var/tmp/markettime-agent/models/EXAONE-4.0-32B",
+    "train_jsonl": "/var/tmp/markettime-agent/data/corpus_v1/markettime_sft_train.jsonl",
+    "val_jsonl": "/var/tmp/markettime-agent/data/corpus_v1/markettime_sft_val_256.jsonl",
+    "out_dir": "/var/tmp/markettime-agent/outputs/exaone_lora",
+    "lr": 0.00015,
+    "ddp": false,
+    "seed": 42,
+    "epochs": 1,
+    "max_steps": 120,
+    "batch_size": 4,
+    "grad_accum": 4,
+    "max_seq_len": 1280,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "save_every": 40,
+    "world_size": 1,
+    "train_sha256": "fef4270a71bae112b14e7e2442ae0c4ff776abe0eda9cf251ba0294f2d59335a",
+    "val_sha256": "aa9e4846a910830b1ab1be564bedfa9509c7d19e69192abca725fd4a1e24376a"
+  },
+  "steps": 120,
+  "gpu_info": [
+    {
+      "name": "NVIDIA H200",
+      "rank": 0,
+      "memory_bytes": 150109880320
+    }
+  ],
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "trainable_params": 133431296,
+  "total_params": 32136647680,
+  "elapsed_seconds": 747.7015021510015,
+  "sha256": "02c6e6d97c120a298eae6b818bc7e497bd02f12dfd9a0655ccfb8865e7c2dd4f",
+  "file": "adapter_model.safetensors"
+}

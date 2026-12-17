@@ -1,0 +1,14 @@
+{
+  "index_size_events": 304877,
+  "total_event_windows": 1100000,
+  "query_count": 1000,
+  "Recall@1": 0.836,
+  "Recall@5": 1.0,
+  "MRR@10": 0.9141666666666668,
+  "temporal_leakage_rate": 0.0,
+  "blocked_future_events": 2745,
+  "avg_query_ms": 0.6985734299814794,
+  "gpu_name": "NVIDIA H200",
+  "elapsed_seconds": 34.32030804500391,
+  "embeddings_sha256": "fa21016571962b9e8fb2a58867481714e65e728a40f26440ba35fed1e2cf8b53"
+}

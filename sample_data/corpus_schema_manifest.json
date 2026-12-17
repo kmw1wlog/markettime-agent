@@ -1,0 +1,80 @@
+{
+  "name": "MarketTime-FinText-TimeSeries Corpus v1.0",
+  "scale": "full",
+  "synthetic_smoke": false,
+  "counts": {
+    "multires_timeseries": 2000000,
+    "event_windows": 1100000,
+    "event_graph_edges": 1217914,
+    "commercetime_ops": 100000,
+    "markettime_sft_train.jsonl": 16000,
+    "markettime_sft_val.jsonl": 2000,
+    "markettime_sft_test.jsonl": 2000,
+    "markettime_eval_bench.jsonl": 300
+  },
+  "total_samples": 4438214,
+  "issuer_events": 304877,
+  "issuer_by_source": {
+    "WRDS_FUNDQ": 191092,
+    "OPENDART": 111751,
+    "OPENDART_EPS": 2034
+  },
+  "split_counts": {
+    "multires_timeseries": {
+      "train": 1400000,
+      "val": 300000,
+      "test": 300000
+    },
+    "event_windows": {
+      "train": 961564,
+      "val": 49409,
+      "test": 89027
+    },
+    "event_graph_edges": {
+      "train": 1012462,
+      "val": 65632,
+      "test": 139820
+    },
+    "commercetime_ops": {
+      "train": 36500,
+      "val": 27400,
+      "test": 36100
+    }
+  },
+  "temporal_leakage": 0,
+  "sha256": {
+    "multires_timeseries.parquet": "7843e3de679956045b8b26729f3efb871909d216aa76ecb3ce6123c9c347320c",
+    "event_windows.parquet": "b4c7574cb0ccd462228728df0ca3f5e131160f26e36cb579df4fc039ca1704f5",
+    "event_graph_edges.parquet": "581163bd690b2dbf3e2bbc4d8b2279766ee704d10f8306cccf6543d3150a5573",
+    "commercetime_ops.parquet": "07abfe224b998f6494561e545708ab93dbeddd2e8f7955d12a0a1436337d7452",
+    "markettime_sft_train.jsonl": "fef4270a71bae112b14e7e2442ae0c4ff776abe0eda9cf251ba0294f2d59335a",
+    "markettime_sft_val.jsonl": "bead0b026de318124c2eafc65bfdf6626f072dfed58fb9485d743edb8038c4f4",
+    "markettime_sft_test.jsonl": "0f0f1203119a15dd3bcf9a42184183f0fc29b2f10beb773ee112235e2d7e06d6",
+    "markettime_eval_bench.jsonl": "4764c7b79bce8e6c1b429bae623b5972341ebd16d954acb9be2e28e3b6514cd3",
+    "graph_tensors.npz": "6bcf84b98b8a8825747914498d3248ccbb193991c72a8f2d616ad28c6f33514d",
+    "ts_tensors.npz": "68c58f54be5a5ffffdc6af866ece8a24507a764f78600c0fec7830969c7f7c6c"
+  },
+  "commerce_source": "synthetic",
+  "event_window_key": [
+    "event_id",
+    "ticker"
+  ],
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_20d",
+    "vol_5d",
+    "vol_20d",
+    "dd_20d",
+    "vol_z20",
+    "sector_rel_5d",
+    "sector_rel_20d",
+    "market_sync_20d"
+  ],
+  "targets": [
+    "post_vol_20d",
+    "vol_regime_label",
+    "event_impact_label",
+    "abnormal_ret_5d"
+  ]
+}
